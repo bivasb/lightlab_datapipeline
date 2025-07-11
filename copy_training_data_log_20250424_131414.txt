@@ -1,0 +1,2088 @@
+
+Processing Shot: 100/350/0020
+No version directories in: X:\projects\BOG\episodes\100\sequences\350\shots\0020\anim\review\animation
+BEFORE directory missing: None
+No version directories in: X:\projects\BOG\episodes\100\sequences\350\shots\0020\cmp\review\comp
+AFTER directory missing: None
+
+Processing Shot: 100/380/0010
+Missing review path: X:\projects\BOG\episodes\100\sequences\380\shots\0010\anim\review\animation
+BEFORE directory missing: None
+Missing review path: X:\projects\BOG\episodes\100\sequences\380\shots\0010\cmp\review\comp
+AFTER directory missing: None
+
+Processing Shot: 101/010/0010
+Converted to MP4: ep101_sq010_s0010_animation.v002.mp4
+Converted to MP4: ep101_sq010_s0010_comp.v003.mp4
+
+Processing Shot: 101/020/0020
+Converted to MP4: ep101_sq020_s0020_animation.v002.mp4
+Converted to MP4: ep101_sq020_s0020_comp.v002.mp4
+
+Processing Shot: 101/030/0040
+Converted to MP4: ep101_sq030_s0040_animation.v002.mp4
+Converted to MP4: ep101_sq030_s0040_comp.v002.mp4
+
+Processing Shot: 101/031/0060
+Converted to MP4: ep101_sq031_s0060_animation.v003.mp4
+Converted to MP4: ep101_sq031_s0060_comp.v002.mp4
+
+Processing Shot: 101/032/0030
+Converted to MP4: ep101_sq032_s0030_animation.v002.mp4
+Converted to MP4: ep101_sq032_s0030_comp.v002.mp4
+
+Processing Shot: 101/032/0640
+Converted to MP4: ep101_sq032_s0640_animation.v001.mp4
+Converted to MP4: ep101_sq032_s0640_comp.v003.mp4
+
+Processing Shot: 101/033/0050
+Converted to MP4: ep101_sq033_s0050_animation.v003.mp4
+Converted to MP4: ep101_sq033_s0050_comp.v006.mp4
+
+Processing Shot: 101/040/0070
+Converted to MP4: ep101_sq040_s0070_animation.v002.mp4
+Converted to MP4: ep101_sq040_s0070_comp.v001.mp4
+
+Processing Shot: 101/050/0080
+Converted to MP4: ep101_sq050_s0080_animation.v003.mp4
+Converted to MP4: ep101_sq050_s0080_comp.v001.mp4
+
+Processing Shot: 101/060/0090
+Converted to MP4: ep101_sq060_s0090_animation.v002.mp4
+Converted to MP4: ep101_sq060_s0090_comp.v003.mp4
+
+Processing Shot: 101/060/0650
+Converted to MP4: ep101_sq060_s0650_animation.v001.mp4
+Converted to MP4: ep101_sq060_s0650_comp.v003.mp4
+
+Processing Shot: 101/070/0100
+Converted to MP4: ep101_sq070_s0100_animation.v003.mp4
+Converted to MP4: ep101_sq070_s0100_comp.v002.mp4
+
+Processing Shot: 101/070/0110
+Converted to MP4: ep101_sq070_s0110_animation.v002.mp4
+Converted to MP4: ep101_sq070_s0110_comp.v001.mp4
+
+Processing Shot: 101/080/0120
+Converted to MP4: ep101_sq080_s0120_animation.v002.mp4
+Converted to MP4: ep101_sq080_s0120_comp.v001.mp4
+
+Processing Shot: 101/090/0130
+Converted to MP4: ep101_sq090_s0130_animation.v002.mp4
+Converted to MP4: ep101_sq090_s0130_comp.v001.mp4
+
+Processing Shot: 101/100/0140
+Converted to MP4: ep101_sq100_s0140_animation.v003.mp4
+Converted to MP4: ep101_sq100_s0140_comp.v006.mp4
+
+Processing Shot: 101/110/0150
+Converted to MP4: ep101_sq110_s0150_animation.v002.mp4
+Converted to MP4: ep101_sq110_s0150_comp.v002.mp4
+
+Processing Shot: 101/110/0160
+Converted to MP4: ep101_sq110_s0160_animation.v002.mp4
+Converted to MP4: ep101_sq110_s0160_comp.v002.mp4
+
+Processing Shot: 101/120/0170
+Converted to MP4: ep101_sq120_s0170_animation.v002.mp4
+Converted to MP4: ep101_sq120_s0170_comp.v001.mp4
+
+Processing Shot: 101/130/0180
+Converted to MP4: ep101_sq130_s0180_animation.v002.mp4
+Converted to MP4: ep101_sq130_s0180_comp.v001.mp4
+
+Processing Shot: 101/140/0190
+Converted to MP4: ep101_sq140_s0190_animation.v002.mp4
+Converted to MP4: ep101_sq140_s0190_comp.v004.mp4
+
+Processing Shot: 101/150/0200
+Converted to MP4: ep101_sq150_s0200_animation.v003.mp4
+Converted to MP4: ep101_sq150_s0200_comp.v002.mp4
+
+Processing Shot: 101/160/0210
+Converted to MP4: ep101_sq160_s0210_animation.v004.mp4
+Converted to MP4: ep101_sq160_s0210_comp.v001.mp4
+
+Processing Shot: 101/170/0220
+Converted to MP4: ep101_sq170_s0220_animation.v002.mp4
+Converted to MP4: ep101_sq170_s0220_comp.v003.mp4
+
+Processing Shot: 101/170/0230
+Converted to MP4: ep101_sq170_s0230_animation.v002.mp4
+Converted to MP4: ep101_sq170_s0230_comp.v005.mp4
+
+Processing Shot: 101/180/0240
+Converted to MP4: ep101_sq180_s0240_animation.v002.mp4
+Converted to MP4: ep101_sq180_s0240_comp.v003.mp4
+
+Processing Shot: 101/190/0250
+Converted to MP4: ep101_sq190_s0250_animation.v002.mp4
+Converted to MP4: ep101_sq190_s0250_comp.v001.mp4
+
+Processing Shot: 101/200/0260
+Converted to MP4: ep101_sq200_s0260_animation.v001.mp4
+Converted to MP4: ep101_sq200_s0260_comp.v001.mp4
+
+Processing Shot: 101/200/0270
+Converted to MP4: ep101_sq200_s0270_animation.v002.mp4
+Converted to MP4: ep101_sq200_s0270_comp.v001.mp4
+
+Processing Shot: 101/210/0280
+Converted to MP4: ep101_sq210_s0280_animation.v001.mp4
+Converted to MP4: ep101_sq210_s0280_comp.v001.mp4
+
+Processing Shot: 101/220/0290
+Converted to MP4: ep101_sq220_s0290_animation.v001.mp4
+Converted to MP4: ep101_sq220_s0290_comp.v001.mp4
+
+Processing Shot: 101/230/0300
+Converted to MP4: ep101_sq230_s0300_animation.v001.mp4
+Converted to MP4: ep101_sq230_s0300_comp.v001.mp4
+
+Processing Shot: 101/240/0310
+Converted to MP4: ep101_sq240_s0310_animation.v002.mp4
+Converted to MP4: ep101_sq240_s0310_comp.v001.mp4
+
+Processing Shot: 101/240/0320
+Converted to MP4: ep101_sq240_s0320_animation.v002.mp4
+Converted to MP4: ep101_sq240_s0320_comp.v001.mp4
+
+Processing Shot: 101/240/0330
+Converted to MP4: ep101_sq240_s0330_animation.v002.mp4
+Converted to MP4: ep101_sq240_s0330_comp.v001.mp4
+
+Processing Shot: 101/240/0340
+Converted to MP4: ep101_sq240_s0340_animation.v002.mp4
+Converted to MP4: ep101_sq240_s0340_comp.v001.mp4
+
+Processing Shot: 101/240/0350
+Converted to MP4: ep101_sq240_s0350_animation.v002.mp4
+Converted to MP4: ep101_sq240_s0350_comp.v001.mp4
+
+Processing Shot: 101/240/0360
+Converted to MP4: ep101_sq240_s0360_animation.v001.mp4
+Converted to MP4: ep101_sq240_s0360_comp.v001.mp4
+
+Processing Shot: 101/240/0370
+Converted to MP4: ep101_sq240_s0370_animation.v002.mp4
+Converted to MP4: ep101_sq240_s0370_comp.v001.mp4
+
+Processing Shot: 101/240/0380
+Converted to MP4: ep101_sq240_s0380_animation.v002.mp4
+Converted to MP4: ep101_sq240_s0380_comp.v001.mp4
+
+Processing Shot: 101/250/0390
+Converted to MP4: ep101_sq250_s0390_animation.v003.mp4
+Converted to MP4: ep101_sq250_s0390_comp.v001.mp4
+
+Processing Shot: 101/250/0400
+Converted to MP4: ep101_sq250_s0400_animation.v002.mp4
+Converted to MP4: ep101_sq250_s0400_comp.v003.mp4
+
+Processing Shot: 101/250/0410
+Converted to MP4: ep101_sq250_s0410_animation.v001.mp4
+Converted to MP4: ep101_sq250_s0410_comp.v003.mp4
+
+Processing Shot: 101/250/0420
+Converted to MP4: ep101_sq250_s0420_animation.v003.mp4
+Converted to MP4: ep101_sq250_s0420_comp.v002.mp4
+
+Processing Shot: 101/260/0430
+Converted to MP4: ep101_sq260_s0430_animation.v002.mp4
+Converted to MP4: ep101_sq260_s0430_comp.v003.mp4
+
+Processing Shot: 101/270/0440
+Converted to MP4: ep101_sq270_s0440_animation.v002.mp4
+Converted to MP4: ep101_sq270_s0440_comp.v002.mp4
+
+Processing Shot: 101/280/0450
+Converted to MP4: ep101_sq280_s0450_animation.v002.mp4
+Converted to MP4: ep101_sq280_s0450_comp.v001.mp4
+
+Processing Shot: 101/281/0470
+Converted to MP4: ep101_sq281_s0470_animation.v002.mp4
+Converted to MP4: ep101_sq281_s0470_comp.v001.mp4
+
+Processing Shot: 101/282/0460
+Converted to MP4: ep101_sq282_s0460_animation.v003.mp4
+Converted to MP4: ep101_sq282_s0460_comp.v001.mp4
+
+Processing Shot: 101/290/0480
+Converted to MP4: ep101_sq290_s0480_animation.v003.mp4
+Converted to MP4: ep101_sq290_s0480_comp.v001.mp4
+
+Processing Shot: 101/300/0490
+Converted to MP4: ep101_sq300_s0490_animation.v002.mp4
+Converted to MP4: ep101_sq300_s0490_comp.v001.mp4
+
+Processing Shot: 101/300/0500
+Converted to MP4: ep101_sq300_s0500_animation.v002.mp4
+Converted to MP4: ep101_sq300_s0500_comp.v003.mp4
+
+Processing Shot: 101/310/0510
+Converted to MP4: ep101_sq310_s0510_animation.v002.mp4
+Converted to MP4: ep101_sq310_s0510_comp.v001.mp4
+
+Processing Shot: 101/320/0520
+Converted to MP4: ep101_sq320_s0520_animation.v002.mp4
+Converted to MP4: ep101_sq320_s0520_comp.v001.mp4
+
+Processing Shot: 101/330/0530
+Converted to MP4: ep101_sq330_s0530_animation.v002.mp4
+Converted to MP4: ep101_sq330_s0530_comp.v001.mp4
+
+Processing Shot: 101/340/0540
+Converted to MP4: ep101_sq340_s0540_animation.v002.mp4
+Converted to MP4: ep101_sq340_s0540_comp.v001.mp4
+
+Processing Shot: 101/350/0550
+Converted to MP4: ep101_sq350_s0550_animation.v002.mp4
+Converted to MP4: ep101_sq350_s0550_comp.v003.mp4
+
+Processing Shot: 101/360/0560
+Converted to MP4: ep101_sq360_s0560_animation.v002.mp4
+Converted to MP4: ep101_sq360_s0560_comp.v003.mp4
+
+Processing Shot: 101/370/0570
+Converted to MP4: ep101_sq370_s0570_animation.v002.mp4
+Converted to MP4: ep101_sq370_s0570_comp.v001.mp4
+
+Processing Shot: 101/380/0580
+Converted to MP4: ep101_sq380_s0580_animation.v003.mp4
+Converted to MP4: ep101_sq380_s0580_comp.v001.mp4
+
+Processing Shot: 101/390/0600
+Converted to MP4: ep101_sq390_s0600_animation.v002.mp4
+Converted to MP4: ep101_sq390_s0600_comp.v001.mp4
+
+Processing Shot: 101/400/0590
+Converted to MP4: ep101_sq400_s0590_animation.v002.mp4
+Converted to MP4: ep101_sq400_s0590_comp.v001.mp4
+
+Processing Shot: 101/410/0610
+Converted to MP4: ep101_sq410_s0610_animation.v002.mp4
+Converted to MP4: ep101_sq410_s0610_comp.v002.mp4
+
+Processing Shot: 101/420/0620
+Converted to MP4: ep101_sq420_s0620_animation.v002.mp4
+Converted to MP4: ep101_sq420_s0620_comp.v001.mp4
+
+Processing Shot: 101/430/0630
+Converted to MP4: ep101_sq430_s0630_animation.v003.mp4
+Converted to MP4: ep101_sq430_s0630_comp.v001.mp4
+
+Processing Shot: 102/010/0010
+Converted to MP4: ep102_sq010_s0010_animation.v001.mp4
+Converted to MP4: ep102_sq010_s0010_comp.v001.mp4
+
+Processing Shot: 102/011/0020
+Converted to MP4: ep102_sq011_s0020_animation.v001.mp4
+Converted to MP4: ep102_sq011_s0020_comp.v001.mp4
+
+Processing Shot: 102/020/0040
+Converted to MP4: ep102_sq020_s0040_animation.v002.mp4
+Converted to MP4: ep102_sq020_s0040_comp.v005.mp4
+
+Processing Shot: 102/021/0030
+Converted to MP4: ep102_sq021_s0030_animation.v001.mp4
+Converted to MP4: ep102_sq021_s0030_comp.v002.mp4
+
+Processing Shot: 102/023/0050
+Converted to MP4: ep102_sq023_s0050_animation.v004.mp4
+Converted to MP4: ep102_sq023_s0050_comp.v001.mp4
+
+Processing Shot: 102/030/0060
+Converted to MP4: ep102_sq030_s0060_animation.v003.mp4
+Converted to MP4: ep102_sq030_s0060_comp.v001.mp4
+
+Processing Shot: 102/031/0070
+Converted to MP4: ep102_sq031_s0070_animation.v002.mp4
+Converted to MP4: ep102_sq031_s0070_comp.v001.mp4
+
+Processing Shot: 102/031/0800
+Converted to MP4: ep102_sq031_s0800_animation.v002.mp4
+Converted to MP4: ep102_sq031_s0800_comp.v002.mp4
+
+Processing Shot: 102/032/0790
+Converted to MP4: ep102_sq032_s0790_animation.v002.mp4
+Converted to MP4: ep102_sq032_s0790_comp.v002.mp4
+
+Processing Shot: 102/040/0080
+Converted to MP4: ep102_sq040_s0080_animation.v003.mp4
+Converted to MP4: ep102_sq040_s0080_comp.v001.mp4
+
+Processing Shot: 102/041/0110
+Converted to MP4: ep102_sq041_s0110_animation.v002.mp4
+Converted to MP4: ep102_sq041_s0110_comp.v001.mp4
+
+Processing Shot: 102/042/0090
+Converted to MP4: ep102_sq042_s0090_animation.v002.mp4
+Converted to MP4: ep102_sq042_s0090_comp.v001.mp4
+
+Processing Shot: 102/042/0100
+Converted to MP4: ep102_sq042_s0100_animation.v001.mp4
+Converted to MP4: ep102_sq042_s0100_comp.v001.mp4
+
+Processing Shot: 102/050/0120
+Converted to MP4: ep102_sq050_s0120_animation.v002.mp4
+Converted to MP4: ep102_sq050_s0120_comp.v001.mp4
+
+Processing Shot: 102/060/0130
+Converted to MP4: ep102_sq060_s0130_animation.v001.mp4
+Converted to MP4: ep102_sq060_s0130_comp.v001.mp4
+
+Processing Shot: 102/060/0140
+Converted to MP4: ep102_sq060_s0140_animation.v002.mp4
+Converted to MP4: ep102_sq060_s0140_comp.v001.mp4
+
+Processing Shot: 102/070/0150
+Converted to MP4: ep102_sq070_s0150_animation.v003.mp4
+Converted to MP4: ep102_sq070_s0150_comp.v001.mp4
+
+Processing Shot: 102/080/0160
+Converted to MP4: ep102_sq080_s0160_animation.v002.mp4
+Converted to MP4: ep102_sq080_s0160_comp.v001.mp4
+
+Processing Shot: 102/080/0170
+Converted to MP4: ep102_sq080_s0170_animation.v002.mp4
+Converted to MP4: ep102_sq080_s0170_comp.v001.mp4
+
+Processing Shot: 102/090/0180
+Converted to MP4: ep102_sq090_s0180_animation.v001.mp4
+Converted to MP4: ep102_sq090_s0180_comp.v001.mp4
+
+Processing Shot: 102/090/0190
+Converted to MP4: ep102_sq090_s0190_animation.v004.mp4
+Converted to MP4: ep102_sq090_s0190_comp.v001.mp4
+
+Processing Shot: 102/090/0200
+Converted to MP4: ep102_sq090_s0200_animation.v003.mp4
+Converted to MP4: ep102_sq090_s0200_comp.v002.mp4
+
+Processing Shot: 102/100/0210
+Converted to MP4: ep102_sq100_s0210_animation.v002.mp4
+Converted to MP4: ep102_sq100_s0210_comp.v001.mp4
+
+Processing Shot: 102/110/0220
+Converted to MP4: ep102_sq110_s0220_animation.v001.mp4
+Converted to MP4: ep102_sq110_s0220_comp.v001.mp4
+
+Processing Shot: 102/120/0230
+Converted to MP4: ep102_sq120_s0230_animation.v002.mp4
+Converted to MP4: ep102_sq120_s0230_comp.v001.mp4
+
+Processing Shot: 102/120/0240
+Converted to MP4: ep102_sq120_s0240_animation.v002.mp4
+Converted to MP4: ep102_sq120_s0240_comp.v001.mp4
+
+Processing Shot: 102/130/0250
+Converted to MP4: ep102_sq130_s0250_animation.v002.mp4
+Converted to MP4: ep102_sq130_s0250_comp.v001.mp4
+
+Processing Shot: 102/130/0280
+Converted to MP4: ep102_sq130_s0280_animation.v002.mp4
+Converted to MP4: ep102_sq130_s0280_comp.v001.mp4
+
+Processing Shot: 102/131/0270
+Converted to MP4: ep102_sq131_s0270_animation.v001.mp4
+Converted to MP4: ep102_sq131_s0270_comp.v002.mp4
+
+Processing Shot: 102/132/0260
+Converted to MP4: ep102_sq132_s0260_animation.v001.mp4
+Converted to MP4: ep102_sq132_s0260_comp.v001.mp4
+
+Processing Shot: 102/140/0290
+Converted to MP4: ep102_sq140_s0290_animation.v003.mp4
+Converted to MP4: ep102_sq140_s0290_comp.v002.mp4
+
+Processing Shot: 102/140/0300
+Converted to MP4: ep102_sq140_s0300_animation.v001.mp4
+Converted to MP4: ep102_sq140_s0300_comp.v002.mp4
+
+Processing Shot: 102/140/0310
+Converted to MP4: ep102_sq140_s0310_animation.v002.mp4
+Converted to MP4: ep102_sq140_s0310_comp.v001.mp4
+
+Processing Shot: 102/160/0320
+Converted to MP4: ep102_sq160_s0320_animation.v006.mp4
+Converted to MP4: ep102_sq160_s0320_comp.v004.mp4
+
+Processing Shot: 102/160/0330
+Converted to MP4: ep102_sq160_s0330_animation.v002.mp4
+Converted to MP4: ep102_sq160_s0330_comp.v004.mp4
+
+Processing Shot: 102/170/0340
+Converted to MP4: ep102_sq170_s0340_animation.v002.mp4
+Converted to MP4: ep102_sq170_s0340_comp.v001.mp4
+
+Processing Shot: 102/170/0350
+Converted to MP4: ep102_sq170_s0350_animation.v001.mp4
+Converted to MP4: ep102_sq170_s0350_comp.v001.mp4
+
+Processing Shot: 102/180/0360
+Converted to MP4: ep102_sq180_s0360_animation.v002.mp4
+Converted to MP4: ep102_sq180_s0360_comp.v001.mp4
+
+Processing Shot: 102/190/0370
+Converted to MP4: ep102_sq190_s0370_animation.v001.mp4
+Converted to MP4: ep102_sq190_s0370_comp.v001.mp4
+
+Processing Shot: 102/190/0380
+Converted to MP4: ep102_sq190_s0380_animation.v002.mp4
+Converted to MP4: ep102_sq190_s0380_comp.v001.mp4
+
+Processing Shot: 102/190/0390
+Converted to MP4: ep102_sq190_s0390_animation.v002.mp4
+Converted to MP4: ep102_sq190_s0390_comp.v001.mp4
+
+Processing Shot: 102/190/0400
+Converted to MP4: ep102_sq190_s0400_animation.v002.mp4
+Converted to MP4: ep102_sq190_s0400_comp.v001.mp4
+
+Processing Shot: 102/190/0410
+Converted to MP4: ep102_sq190_s0410_animation.v001.mp4
+Converted to MP4: ep102_sq190_s0410_comp.v001.mp4
+
+Processing Shot: 102/200/0420
+Converted to MP4: ep102_sq200_s0420_animation.v002.mp4
+Converted to MP4: ep102_sq200_s0420_comp.v001.mp4
+
+Processing Shot: 102/200/0430
+Converted to MP4: ep102_sq200_s0430_animation.v001.mp4
+Converted to MP4: ep102_sq200_s0430_comp.v001.mp4
+
+Processing Shot: 102/210/0440
+Converted to MP4: ep102_sq210_s0440_animation.v002.mp4
+Converted to MP4: ep102_sq210_s0440_comp.v001.mp4
+
+Processing Shot: 102/220/0450
+Converted to MP4: ep102_sq220_s0450_animation.v001.mp4
+Converted to MP4: ep102_sq220_s0450_comp.v001.mp4
+
+Processing Shot: 102/220/0460
+Converted to MP4: ep102_sq220_s0460_animation.v001.mp4
+Converted to MP4: ep102_sq220_s0460_comp.v001.mp4
+
+Processing Shot: 102/220/0480
+Converted to MP4: ep102_sq220_s0480_animation.v003.mp4
+Converted to MP4: ep102_sq220_s0480_comp.v001.mp4
+
+Processing Shot: 102/220/0490
+Converted to MP4: ep102_sq220_s0490_animation.v001.mp4
+Converted to MP4: ep102_sq220_s0490_comp.v001.mp4
+
+Processing Shot: 102/220/0510
+Converted to MP4: ep102_sq220_s0510_animation.v002.mp4
+Converted to MP4: ep102_sq220_s0510_comp.v001.mp4
+
+Processing Shot: 102/240/0470
+Converted to MP4: ep102_sq240_s0470_animation.v002.mp4
+Converted to MP4: ep102_sq240_s0470_comp.v003.mp4
+
+Processing Shot: 102/240/0810
+Converted to MP4: ep102_sq240_s0810_animation.v002.mp4
+Converted to MP4: ep102_sq240_s0810_comp.v002.mp4
+
+Processing Shot: 102/250/0500
+Converted to MP4: ep102_sq250_s0500_animation.v002.mp4
+Converted to MP4: ep102_sq250_s0500_comp.v001.mp4
+
+Processing Shot: 102/260/0520
+Converted to MP4: ep102_sq260_s0520_animation.v001.mp4
+Converted to MP4: ep102_sq260_s0520_comp.v001.mp4
+
+Processing Shot: 102/261/0530
+Converted to MP4: ep102_sq261_s0530_animation.v002.mp4
+Converted to MP4: ep102_sq261_s0530_comp.v001.mp4
+
+Processing Shot: 102/270/0540
+Converted to MP4: ep102_sq270_s0540_animation.v001.mp4
+Converted to MP4: ep102_sq270_s0540_comp.v001.mp4
+
+Processing Shot: 102/270/0550
+Converted to MP4: ep102_sq270_s0550_animation.v002.mp4
+Converted to MP4: ep102_sq270_s0550_comp.v001.mp4
+
+Processing Shot: 102/270/0560
+Converted to MP4: ep102_sq270_s0560_animation.v001.mp4
+Converted to MP4: ep102_sq270_s0560_comp.v001.mp4
+
+Processing Shot: 102/270/0570
+Converted to MP4: ep102_sq270_s0570_animation.v002.mp4
+Converted to MP4: ep102_sq270_s0570_comp.v001.mp4
+
+Processing Shot: 102/280/0580
+Converted to MP4: ep102_sq280_s0580_animation.v002.mp4
+Converted to MP4: ep102_sq280_s0580_comp.v001.mp4
+
+Processing Shot: 102/290/0600
+Converted to MP4: ep102_sq290_s0600_animation.v001.mp4
+Converted to MP4: ep102_sq290_s0600_comp.v001.mp4
+
+Processing Shot: 102/290/0820
+Converted to MP4: ep102_sq290_s0820_animation.v002.mp4
+Converted to MP4: ep102_sq290_s0820_comp.v001.mp4
+
+Processing Shot: 102/300/0610
+Converted to MP4: ep102_sq300_s0610_animation.v002.mp4
+Converted to MP4: ep102_sq300_s0610_comp.v001.mp4
+
+Processing Shot: 102/301/0590
+Converted to MP4: ep102_sq301_s0590_animation.v001.mp4
+Converted to MP4: ep102_sq301_s0590_comp.v001.mp4
+
+Processing Shot: 102/310/0620
+Converted to MP4: ep102_sq310_s0620_animation.v002.mp4
+Converted to MP4: ep102_sq310_s0620_comp.v001.mp4
+
+Processing Shot: 102/311/0630
+Converted to MP4: ep102_sq311_s0630_animation.v002.mp4
+Converted to MP4: ep102_sq311_s0630_comp.v001.mp4
+
+Processing Shot: 102/312/0640
+Converted to MP4: ep102_sq312_s0640_animation.v002.mp4
+Converted to MP4: ep102_sq312_s0640_comp.v001.mp4
+
+Processing Shot: 102/312/0650
+Converted to MP4: ep102_sq312_s0650_animation.v002.mp4
+Converted to MP4: ep102_sq312_s0650_comp.v001.mp4
+
+Processing Shot: 102/320/0660
+Converted to MP4: ep102_sq320_s0660_animation.v003.mp4
+Converted to MP4: ep102_sq320_s0660_comp.v001.mp4
+
+Processing Shot: 102/320/0670
+Converted to MP4: ep102_sq320_s0670_animation.v002.mp4
+Converted to MP4: ep102_sq320_s0670_comp.v001.mp4
+
+Processing Shot: 102/321/0680
+Converted to MP4: ep102_sq321_s0680_animation.v003.mp4
+Converted to MP4: ep102_sq321_s0680_comp.v001.mp4
+
+Processing Shot: 102/321/0690
+Converted to MP4: ep102_sq321_s0690_animation.v001.mp4
+Converted to MP4: ep102_sq321_s0690_comp.v001.mp4
+
+Processing Shot: 102/321/0700
+Converted to MP4: ep102_sq321_s0700_animation.v003.mp4
+Converted to MP4: ep102_sq321_s0700_comp.v001.mp4
+
+Processing Shot: 102/350/0710
+Converted to MP4: ep102_sq350_s0710_animation.v002.mp4
+Converted to MP4: ep102_sq350_s0710_comp.v001.mp4
+
+Processing Shot: 102/350/0720
+Converted to MP4: ep102_sq350_s0720_animation.v002.mp4
+Converted to MP4: ep102_sq350_s0720_comp.v001.mp4
+
+Processing Shot: 102/360/0730
+Converted to MP4: ep102_sq360_s0730_animation.v002.mp4
+Converted to MP4: ep102_sq360_s0730_comp.v001.mp4
+
+Processing Shot: 102/370/0740
+Converted to MP4: ep102_sq370_s0740_animation.v002.mp4
+Converted to MP4: ep102_sq370_s0740_comp.v001.mp4
+
+Processing Shot: 102/380/0750
+Converted to MP4: ep102_sq380_s0750_animation.v003.mp4
+Converted to MP4: ep102_sq380_s0750_comp.v001.mp4
+
+Processing Shot: 102/390/0760
+Converted to MP4: ep102_sq390_s0760_animation.v001.mp4
+Converted to MP4: ep102_sq390_s0760_comp.v001.mp4
+
+Processing Shot: 102/400/0770
+Converted to MP4: ep102_sq400_s0770_animation.v002.mp4
+Converted to MP4: ep102_sq400_s0770_comp.v001.mp4
+
+Processing Shot: 102/400/0780
+Converted to MP4: ep102_sq400_s0780_animation.v003.mp4
+Converted to MP4: ep102_sq400_s0780_comp.v001.mp4
+
+Processing Shot: 103/010/0010
+Converted to MP4: ep103_sq010_s0010_animation.v002.mp4
+Converted to MP4: ep103_sq010_s0010_comp.v001.mp4
+
+Processing Shot: 103/011/0020
+Converted to MP4: ep103_sq011_s0020_animation.v002.mp4
+Converted to MP4: ep103_sq011_s0020_comp.v001.mp4
+
+Processing Shot: 103/021/0030
+Converted to MP4: ep103_sq021_s0030_animation.v002.mp4
+Converted to MP4: ep103_sq021_s0030_comp.v002.mp4
+
+Processing Shot: 103/022/0040
+Converted to MP4: ep103_sq022_s0040_animation.v003.mp4
+Converted to MP4: ep103_sq022_s0040_comp.v003.mp4
+
+Processing Shot: 103/030/0050
+Converted to MP4: ep103_sq030_s0050_animation.v002.mp4
+Converted to MP4: ep103_sq030_s0050_comp.v001.mp4
+
+Processing Shot: 103/030/0070
+Converted to MP4: ep103_sq030_s0070_animation.v002.mp4
+Converted to MP4: ep103_sq030_s0070_comp.v004.mp4
+
+Processing Shot: 103/032/0060
+Converted to MP4: ep103_sq032_s0060_animation.v002.mp4
+Converted to MP4: ep103_sq032_s0060_comp.v003.mp4
+
+Processing Shot: 103/035/0080
+Converted to MP4: ep103_sq035_s0080_animation.v002.mp4
+Converted to MP4: ep103_sq035_s0080_comp.v001.mp4
+
+Processing Shot: 103/040/0090
+Converted to MP4: ep103_sq040_s0090_animation.v001.mp4
+Converted to MP4: ep103_sq040_s0090_comp.v002.mp4
+
+Processing Shot: 103/041/0100
+Converted to MP4: ep103_sq041_s0100_animation.v002.mp4
+Converted to MP4: ep103_sq041_s0100_comp.v005.mp4
+
+Processing Shot: 103/050/0110
+Converted to MP4: ep103_sq050_s0110_animation.v003.mp4
+Converted to MP4: ep103_sq050_s0110_comp.v001.mp4
+
+Processing Shot: 103/050/0120
+Converted to MP4: ep103_sq050_s0120_animation.v003.mp4
+Converted to MP4: ep103_sq050_s0120_comp.v004.mp4
+
+Processing Shot: 103/051/0140
+Converted to MP4: ep103_sq051_s0140_animation.v001.mp4
+Converted to MP4: ep103_sq051_s0140_comp.v002.mp4
+
+Processing Shot: 103/052/0130
+Converted to MP4: ep103_sq052_s0130_animation.v003.mp4
+Converted to MP4: ep103_sq052_s0130_comp.v001.mp4
+
+Processing Shot: 103/065/0740
+Converted to MP4: ep103_sq065_s0740_animation.v001.mp4
+Converted to MP4: ep103_sq065_s0740_comp.v001.mp4
+
+Processing Shot: 103/066/0150
+Converted to MP4: ep103_sq066_s0150_animation.v003.mp4
+Converted to MP4: ep103_sq066_s0150_comp.v001.mp4
+
+Processing Shot: 103/070/0190
+Converted to MP4: ep103_sq070_s0190_animation.v003.mp4
+Converted to MP4: ep103_sq070_s0190_comp.v001.mp4
+
+Processing Shot: 103/072/0160
+Converted to MP4: ep103_sq072_s0160_animation.v003.mp4
+Converted to MP4: ep103_sq072_s0160_comp.v001.mp4
+
+Processing Shot: 103/072/0180
+Converted to MP4: ep103_sq072_s0180_animation.v002.mp4
+Converted to MP4: ep103_sq072_s0180_comp.v001.mp4
+
+Processing Shot: 103/072/0210
+Converted to MP4: ep103_sq072_s0210_animation.v002.mp4
+Converted to MP4: ep103_sq072_s0210_comp.v001.mp4
+
+Processing Shot: 103/075/0170
+Converted to MP4: ep103_sq075_s0170_animation.v002.mp4
+Converted to MP4: ep103_sq075_s0170_comp.v003.mp4
+
+Processing Shot: 103/077/0200
+Converted to MP4: ep103_sq077_s0200_animation.v002.mp4
+Converted to MP4: ep103_sq077_s0200_comp.v001.mp4
+
+Processing Shot: 103/090/0230
+Converted to MP4: ep103_sq090_s0230_animation.v002.mp4
+Converted to MP4: ep103_sq090_s0230_comp.v001.mp4
+
+Processing Shot: 103/101/0220
+Converted to MP4: ep103_sq101_s0220_animation.v002.mp4
+Converted to MP4: ep103_sq101_s0220_comp.v001.mp4
+
+Processing Shot: 103/105/0240
+Converted to MP4: ep103_sq105_s0240_animation.v002.mp4
+Converted to MP4: ep103_sq105_s0240_comp.v001.mp4
+
+Processing Shot: 103/110/0250
+Converted to MP4: ep103_sq110_s0250_animation.v002.mp4
+Converted to MP4: ep103_sq110_s0250_comp.v002.mp4
+
+Processing Shot: 103/110/0260
+Converted to MP4: ep103_sq110_s0260_animation.v002.mp4
+Converted to MP4: ep103_sq110_s0260_comp.v002.mp4
+
+Processing Shot: 103/110/0270
+Converted to MP4: ep103_sq110_s0270_animation.v002.mp4
+Converted to MP4: ep103_sq110_s0270_comp.v001.mp4
+
+Processing Shot: 103/110/0280
+Converted to MP4: ep103_sq110_s0280_animation.v002.mp4
+Converted to MP4: ep103_sq110_s0280_comp.v001.mp4
+
+Processing Shot: 103/110/0290
+Converted to MP4: ep103_sq110_s0290_animation.v002.mp4
+Converted to MP4: ep103_sq110_s0290_comp.v001.mp4
+
+Processing Shot: 103/120/0300
+Converted to MP4: ep103_sq120_s0300_animation.v002.mp4
+Converted to MP4: ep103_sq120_s0300_comp.v001.mp4
+
+Processing Shot: 103/120/0320
+Converted to MP4: ep103_sq120_s0320_animation.v002.mp4
+Converted to MP4: ep103_sq120_s0320_comp.v002.mp4
+
+Processing Shot: 103/125/0310
+Converted to MP4: ep103_sq125_s0310_animation.v002.mp4
+Converted to MP4: ep103_sq125_s0310_comp.v001.mp4
+
+Processing Shot: 103/125/0330
+Converted to MP4: ep103_sq125_s0330_animation.v001.mp4
+Converted to MP4: ep103_sq125_s0330_comp.v001.mp4
+
+Processing Shot: 103/125/0340
+Converted to MP4: ep103_sq125_s0340_animation.v001.mp4
+Converted to MP4: ep103_sq125_s0340_comp.v001.mp4
+
+Processing Shot: 103/130/0350
+Converted to MP4: ep103_sq130_s0350_animation.v003.mp4
+Converted to MP4: ep103_sq130_s0350_comp.v002.mp4
+
+Processing Shot: 103/130/0370
+Converted to MP4: ep103_sq130_s0370_animation.v003.mp4
+Converted to MP4: ep103_sq130_s0370_comp.v002.mp4
+
+Processing Shot: 103/130/0390
+Converted to MP4: ep103_sq130_s0390_animation.v002.mp4
+Converted to MP4: ep103_sq130_s0390_comp.v002.mp4
+
+Processing Shot: 103/130/0750
+Converted to MP4: ep103_sq130_s0750_animation.v001.mp4
+Converted to MP4: ep103_sq130_s0750_comp.v001.mp4
+
+Processing Shot: 103/131/0410
+Converted to MP4: ep103_sq131_s0410_animation.v002.mp4
+Converted to MP4: ep103_sq131_s0410_comp.v001.mp4
+
+Processing Shot: 103/140/0360
+Converted to MP4: ep103_sq140_s0360_animation.v002.mp4
+Converted to MP4: ep103_sq140_s0360_comp.v005.mp4
+
+Processing Shot: 103/140/0400
+Converted to MP4: ep103_sq140_s0400_animation.v003.mp4
+Converted to MP4: ep103_sq140_s0400_comp.v003.mp4
+
+Processing Shot: 103/145/0380
+Converted to MP4: ep103_sq145_s0380_animation.v002.mp4
+Converted to MP4: ep103_sq145_s0380_comp.v002.mp4
+
+Processing Shot: 103/161/0430
+Converted to MP4: ep103_sq161_s0430_animation.v002.mp4
+Converted to MP4: ep103_sq161_s0430_comp.v001.mp4
+
+Processing Shot: 103/161/0440
+Converted to MP4: ep103_sq161_s0440_animation.v003.mp4
+Converted to MP4: ep103_sq161_s0440_comp.v001.mp4
+
+Processing Shot: 103/161/0450
+Converted to MP4: ep103_sq161_s0450_animation.v002.mp4
+Converted to MP4: ep103_sq161_s0450_comp.v001.mp4
+
+Processing Shot: 103/163/0420
+Converted to MP4: ep103_sq163_s0420_animation.v002.mp4
+Converted to MP4: ep103_sq163_s0420_comp.v002.mp4
+
+Processing Shot: 103/166/0460
+Converted to MP4: ep103_sq166_s0460_animation.v002.mp4
+Converted to MP4: ep103_sq166_s0460_comp.v001.mp4
+
+Processing Shot: 103/166/0470
+Converted to MP4: ep103_sq166_s0470_animation.v002.mp4
+Converted to MP4: ep103_sq166_s0470_comp.v001.mp4
+
+Processing Shot: 103/166/0480
+Converted to MP4: ep103_sq166_s0480_animation.v002.mp4
+Converted to MP4: ep103_sq166_s0480_comp.v001.mp4
+
+Processing Shot: 103/166/0490
+Converted to MP4: ep103_sq166_s0490_animation.v002.mp4
+Converted to MP4: ep103_sq166_s0490_comp.v001.mp4
+
+Processing Shot: 103/166/0500
+Converted to MP4: ep103_sq166_s0500_animation.v002.mp4
+Converted to MP4: ep103_sq166_s0500_comp.v001.mp4
+
+Processing Shot: 103/170/0510
+Converted to MP4: ep103_sq170_s0510_animation.v002.mp4
+Converted to MP4: ep103_sq170_s0510_comp.v001.mp4
+
+Processing Shot: 103/180/0530
+Converted to MP4: ep103_sq180_s0530_animation.v002.mp4
+Converted to MP4: ep103_sq180_s0530_comp.v001.mp4
+
+Processing Shot: 103/180/0550
+Converted to MP4: ep103_sq180_s0550_animation.v001.mp4
+Converted to MP4: ep103_sq180_s0550_comp.v002.mp4
+
+Processing Shot: 103/180/0560
+Converted to MP4: ep103_sq180_s0560_animation.v002.mp4
+Converted to MP4: ep103_sq180_s0560_comp.v001.mp4
+
+Processing Shot: 103/180/0570
+Converted to MP4: ep103_sq180_s0570_animation.v001.mp4
+Converted to MP4: ep103_sq180_s0570_comp.v002.mp4
+
+Processing Shot: 103/190/0540
+Converted to MP4: ep103_sq190_s0540_animation.v001.mp4
+Converted to MP4: ep103_sq190_s0540_comp.v001.mp4
+
+Processing Shot: 103/211/0580
+Converted to MP4: ep103_sq211_s0580_animation.v002.mp4
+Converted to MP4: ep103_sq211_s0580_comp.v002.mp4
+
+Processing Shot: 103/211/0590
+Converted to MP4: ep103_sq211_s0590_animation.v002.mp4
+Converted to MP4: ep103_sq211_s0590_comp.v002.mp4
+
+Processing Shot: 103/211/0600
+Converted to MP4: ep103_sq211_s0600_animation.v001.mp4
+Converted to MP4: ep103_sq211_s0600_comp.v001.mp4
+
+Processing Shot: 103/211/0620
+Converted to MP4: ep103_sq211_s0620_animation.v002.mp4
+Converted to MP4: ep103_sq211_s0620_comp.v001.mp4
+
+Processing Shot: 103/215/0610
+Converted to MP4: ep103_sq215_s0610_animation.v002.mp4
+Converted to MP4: ep103_sq215_s0610_comp.v002.mp4
+
+Processing Shot: 103/250/0720
+Converted to MP4: ep103_sq250_s0720_animation.v002.mp4
+Converted to MP4: ep103_sq250_s0720_comp.v003.mp4
+
+Processing Shot: 103/270/0730
+Converted to MP4: ep103_sq270_s0730_animation.v002.mp4
+Converted to MP4: ep103_sq270_s0730_comp.v001.mp4
+
+Processing Shot: 103/300/0640
+Converted to MP4: ep103_sq300_s0640_animation.v002.mp4
+Converted to MP4: ep103_sq300_s0640_comp.v001.mp4
+
+Processing Shot: 103/300/0660
+Converted to MP4: ep103_sq300_s0660_animation.v002.mp4
+Converted to MP4: ep103_sq300_s0660_comp.v001.mp4
+
+Processing Shot: 103/300/0680
+Converted to MP4: ep103_sq300_s0680_animation.v001.mp4
+Converted to MP4: ep103_sq300_s0680_comp.v001.mp4
+
+Processing Shot: 103/310/0630
+Converted to MP4: ep103_sq310_s0630_animation.v002.mp4
+Converted to MP4: ep103_sq310_s0630_comp.v001.mp4
+
+Processing Shot: 103/320/0700
+Converted to MP4: ep103_sq320_s0700_animation.v002.mp4
+Converted to MP4: ep103_sq320_s0700_comp.v002.mp4
+
+Processing Shot: 103/320/0710
+Converted to MP4: ep103_sq320_s0710_animation.v003.mp4
+Converted to MP4: ep103_sq320_s0710_comp.v001.mp4
+
+Processing Shot: 103/401/0520
+Converted to MP4: ep103_sq401_s0520_animation.v002.mp4
+Converted to MP4: ep103_sq401_s0520_comp.v002.mp4
+
+Processing Shot: 103/500/0650
+Converted to MP4: ep103_sq500_s0650_animation.v002.mp4
+Converted to MP4: ep103_sq500_s0650_comp.v001.mp4
+
+Processing Shot: 103/500/0670
+Converted to MP4: ep103_sq500_s0670_animation.v002.mp4
+Converted to MP4: ep103_sq500_s0670_comp.v001.mp4
+
+Processing Shot: 103/600/0690
+Converted to MP4: ep103_sq600_s0690_animation.v002.mp4
+Converted to MP4: ep103_sq600_s0690_comp.v001.mp4
+
+Processing Shot: 103/700/0760
+Converted to MP4: ep103_sq700_s0760_animation.v002.mp4
+Converted to MP4: ep103_sq700_s0760_comp.v002.mp4
+
+Processing Shot: 104/010/0010
+Converted to MP4: ep104_sq010_s0010_animation.v002.mp4
+Converted to MP4: ep104_sq010_s0010_comp.v001.mp4
+
+Processing Shot: 104/010/0020
+Converted to MP4: ep104_sq010_s0020_animation.v001.mp4
+Converted to MP4: ep104_sq010_s0020_comp.v001.mp4
+
+Processing Shot: 104/010/0680
+Converted to MP4: ep104_sq010_s0680_animation.v003.mp4
+Converted to MP4: ep104_sq010_s0680_comp.v001.mp4
+
+Processing Shot: 104/011/0030
+Converted to MP4: ep104_sq011_s0030_animation.v001.mp4
+Converted to MP4: ep104_sq011_s0030_comp.v001.mp4
+
+Processing Shot: 104/020/0040
+Converted to MP4: ep104_sq020_s0040_animation.v002.mp4
+Converted to MP4: ep104_sq020_s0040_comp.v002.mp4
+
+Processing Shot: 104/020/0050
+Converted to MP4: ep104_sq020_s0050_animation.v001.mp4
+Converted to MP4: ep104_sq020_s0050_comp.v002.mp4
+
+Processing Shot: 104/020/0060
+Converted to MP4: ep104_sq020_s0060_animation.v001.mp4
+Converted to MP4: ep104_sq020_s0060_comp.v003.mp4
+
+Processing Shot: 104/040/0070
+Converted to MP4: ep104_sq040_s0070_animation.v001.mp4
+Converted to MP4: ep104_sq040_s0070_comp.v001.mp4
+
+Processing Shot: 104/040/0080
+Converted to MP4: ep104_sq040_s0080_animation.v002.mp4
+Converted to MP4: ep104_sq040_s0080_comp.v007.mp4
+
+Processing Shot: 104/050/0090
+Converted to MP4: ep104_sq050_s0090_animation.v002.mp4
+Converted to MP4: ep104_sq050_s0090_comp.v002.mp4
+
+Processing Shot: 104/060/0100
+Converted to MP4: ep104_sq060_s0100_animation.v002.mp4
+Converted to MP4: ep104_sq060_s0100_comp.v002.mp4
+
+Processing Shot: 104/060/0110
+Converted to MP4: ep104_sq060_s0110_animation.v002.mp4
+Converted to MP4: ep104_sq060_s0110_comp.v002.mp4
+
+Processing Shot: 104/060/0120
+Converted to MP4: ep104_sq060_s0120_animation.v002.mp4
+Converted to MP4: ep104_sq060_s0120_comp.v001.mp4
+
+Processing Shot: 104/070/0130
+Converted to MP4: ep104_sq070_s0130_animation.v002.mp4
+Converted to MP4: ep104_sq070_s0130_comp.v001.mp4
+
+Processing Shot: 104/080/0140
+Converted to MP4: ep104_sq080_s0140_animation.v002.mp4
+Converted to MP4: ep104_sq080_s0140_comp.v002.mp4
+
+Processing Shot: 104/090/0150
+Converted to MP4: ep104_sq090_s0150_animation.v002.mp4
+Converted to MP4: ep104_sq090_s0150_comp.v001.mp4
+
+Processing Shot: 104/100/0160
+Converted to MP4: ep104_sq100_s0160_animation.v001.mp4
+Converted to MP4: ep104_sq100_s0160_comp.v001.mp4
+
+Processing Shot: 104/100/0170
+Converted to MP4: ep104_sq100_s0170_animation.v001.mp4
+Converted to MP4: ep104_sq100_s0170_comp.v001.mp4
+
+Processing Shot: 104/110/0180
+Converted to MP4: ep104_sq110_s0180_animation.v001.mp4
+Converted to MP4: ep104_sq110_s0180_comp.v002.mp4
+
+Processing Shot: 104/120/0190
+Converted to MP4: ep104_sq120_s0190_animation.v002.mp4
+Converted to MP4: ep104_sq120_s0190_comp.v002.mp4
+
+Processing Shot: 104/130/0220
+Converted to MP4: ep104_sq130_s0220_animation.v001.mp4
+Converted to MP4: ep104_sq130_s0220_comp.v001.mp4
+
+Processing Shot: 104/130/0270
+Converted to MP4: ep104_sq130_s0270_animation.v002.mp4
+Converted to MP4: ep104_sq130_s0270_comp.v001.mp4
+
+Processing Shot: 104/131/0200
+Missing review path: X:\projects\BOG\episodes\104\sequences\131\shots\0200\anim\review\animation
+BEFORE directory missing: None
+Missing review path: X:\projects\BOG\episodes\104\sequences\131\shots\0200\cmp\review\comp
+AFTER directory missing: None
+
+Processing Shot: 104/131/0210
+Missing review path: X:\projects\BOG\episodes\104\sequences\131\shots\0210\anim\review\animation
+BEFORE directory missing: None
+Missing review path: X:\projects\BOG\episodes\104\sequences\131\shots\0210\cmp\review\comp
+AFTER directory missing: None
+
+Processing Shot: 104/131/0230
+Converted to MP4: ep104_sq131_s0230_animation.v003.mp4
+Converted to MP4: ep104_sq131_s0230_comp.v003.mp4
+
+Processing Shot: 104/131/0240
+Converted to MP4: ep104_sq131_s0240_animation.v003.mp4
+Converted to MP4: ep104_sq131_s0240_comp.v003.mp4
+
+Processing Shot: 104/131/0250
+Converted to MP4: ep104_sq131_s0250_animation.v001.mp4
+Converted to MP4: ep104_sq131_s0250_comp.v003.mp4
+
+Processing Shot: 104/131/0260
+Converted to MP4: ep104_sq131_s0260_animation.v001.mp4
+Converted to MP4: ep104_sq131_s0260_comp.v003.mp4
+
+Processing Shot: 104/132/0280
+Converted to MP4: ep104_sq132_s0280_animation.v002.mp4
+Converted to MP4: ep104_sq132_s0280_comp.v001.mp4
+
+Processing Shot: 104/134/0201
+Converted to MP4: ep104_sq134_s0201_animation.v002.mp4
+Converted to MP4: ep104_sq134_s0201_comp.v001.mp4
+
+Processing Shot: 104/134/0211
+Converted to MP4: ep104_sq134_s0211_animation.v001.mp4
+Converted to MP4: ep104_sq134_s0211_comp.v001.mp4
+
+Processing Shot: 104/140/0290
+Converted to MP4: ep104_sq140_s0290_animation.v002.mp4
+Converted to MP4: ep104_sq140_s0290_comp.v003.mp4
+
+Processing Shot: 104/150/0300
+Converted to MP4: ep104_sq150_s0300_animation.v001.mp4
+Converted to MP4: ep104_sq150_s0300_comp.v001.mp4
+
+Processing Shot: 104/150/0310
+Converted to MP4: ep104_sq150_s0310_animation.v002.mp4
+Converted to MP4: ep104_sq150_s0310_comp.v002.mp4
+
+Processing Shot: 104/150/0320
+Converted to MP4: ep104_sq150_s0320_animation.v001.mp4
+Converted to MP4: ep104_sq150_s0320_comp.v002.mp4
+
+Processing Shot: 104/161/0330
+Converted to MP4: ep104_sq161_s0330_animation.v001.mp4
+Converted to MP4: ep104_sq161_s0330_comp.v002.mp4
+
+Processing Shot: 104/161/0340
+Converted to MP4: ep104_sq161_s0340_animation.v004.mp4
+Converted to MP4: ep104_sq161_s0340_comp.v001.mp4
+
+Processing Shot: 104/170/0350
+Converted to MP4: ep104_sq170_s0350_animation.v002.mp4
+Converted to MP4: ep104_sq170_s0350_comp.v001.mp4
+
+Processing Shot: 104/170/0360
+Converted to MP4: ep104_sq170_s0360_animation.v001.mp4
+Converted to MP4: ep104_sq170_s0360_comp.v001.mp4
+
+Processing Shot: 104/170/0370
+Converted to MP4: ep104_sq170_s0370_animation.v002.mp4
+Converted to MP4: ep104_sq170_s0370_comp.v001.mp4
+
+Processing Shot: 104/170/0380
+Converted to MP4: ep104_sq170_s0380_animation.v002.mp4
+Converted to MP4: ep104_sq170_s0380_comp.v001.mp4
+
+Processing Shot: 104/170/0390
+Converted to MP4: ep104_sq170_s0390_animation.v002.mp4
+Converted to MP4: ep104_sq170_s0390_comp.v002.mp4
+
+Processing Shot: 104/180/0400
+Converted to MP4: ep104_sq180_s0400_animation.v001.mp4
+Converted to MP4: ep104_sq180_s0400_comp.v001.mp4
+
+Processing Shot: 104/180/0410
+Converted to MP4: ep104_sq180_s0410_animation.v002.mp4
+Converted to MP4: ep104_sq180_s0410_comp.v002.mp4
+
+Processing Shot: 104/190/0420
+Converted to MP4: ep104_sq190_s0420_animation.v003.mp4
+Converted to MP4: ep104_sq190_s0420_comp.v001.mp4
+
+Processing Shot: 104/200/0430
+Converted to MP4: ep104_sq200_s0430_animation.v003.mp4
+Converted to MP4: ep104_sq200_s0430_comp.v001.mp4
+
+Processing Shot: 104/210/0440
+Converted to MP4: ep104_sq210_s0440_animation.v003.mp4
+Converted to MP4: ep104_sq210_s0440_comp.v002.mp4
+
+Processing Shot: 104/220/0450
+Converted to MP4: ep104_sq220_s0450_animation.v003.mp4
+Converted to MP4: ep104_sq220_s0450_comp.v002.mp4
+
+Processing Shot: 104/230/0460
+Converted to MP4: ep104_sq230_s0460_animation.v003.mp4
+Converted to MP4: ep104_sq230_s0460_comp.v001.mp4
+
+Processing Shot: 104/240/0470
+Converted to MP4: ep104_sq240_s0470_animation.v003.mp4
+Converted to MP4: ep104_sq240_s0470_comp.v001.mp4
+
+Processing Shot: 104/250/0480
+Converted to MP4: ep104_sq250_s0480_animation.v002.mp4
+Converted to MP4: ep104_sq250_s0480_comp.v002.mp4
+
+Processing Shot: 104/260/0490
+Converted to MP4: ep104_sq260_s0490_animation.v003.mp4
+Converted to MP4: ep104_sq260_s0490_comp.v001.mp4
+
+Processing Shot: 104/270/0500
+Converted to MP4: ep104_sq270_s0500_animation.v001.mp4
+Converted to MP4: ep104_sq270_s0500_comp.v004.mp4
+
+Processing Shot: 104/280/0510
+Converted to MP4: ep104_sq280_s0510_animation.v002.mp4
+Converted to MP4: ep104_sq280_s0510_comp.v002.mp4
+
+Processing Shot: 104/290/0520
+Converted to MP4: ep104_sq290_s0520_animation.v001.mp4
+Converted to MP4: ep104_sq290_s0520_comp.v001.mp4
+
+Processing Shot: 104/290/0530
+Converted to MP4: ep104_sq290_s0530_animation.v003.mp4
+Converted to MP4: ep104_sq290_s0530_comp.v003.mp4
+
+Processing Shot: 104/300/0540
+Converted to MP4: ep104_sq300_s0540_animation.v001.mp4
+Converted to MP4: ep104_sq300_s0540_comp.v001.mp4
+
+Processing Shot: 104/310/0550
+Converted to MP4: ep104_sq310_s0550_animation.v003.mp4
+Converted to MP4: ep104_sq310_s0550_comp.v001.mp4
+
+Processing Shot: 104/310/0560
+Converted to MP4: ep104_sq310_s0560_animation.v003.mp4
+Converted to MP4: ep104_sq310_s0560_comp.v002.mp4
+
+Processing Shot: 104/320/0570
+Converted to MP4: ep104_sq320_s0570_animation.v002.mp4
+Converted to MP4: ep104_sq320_s0570_comp.v002.mp4
+
+Processing Shot: 104/330/0580
+Converted to MP4: ep104_sq330_s0580_animation.v003.mp4
+Converted to MP4: ep104_sq330_s0580_comp.v001.mp4
+
+Processing Shot: 104/330/0590
+Converted to MP4: ep104_sq330_s0590_animation.v002.mp4
+Converted to MP4: ep104_sq330_s0590_comp.v002.mp4
+
+Processing Shot: 104/330/0600
+Converted to MP4: ep104_sq330_s0600_animation.v002.mp4
+Converted to MP4: ep104_sq330_s0600_comp.v001.mp4
+
+Processing Shot: 104/340/0610
+Converted to MP4: ep104_sq340_s0610_animation.v003.mp4
+Converted to MP4: ep104_sq340_s0610_comp.v001.mp4
+
+Processing Shot: 104/340/0620
+Converted to MP4: ep104_sq340_s0620_animation.v001.mp4
+Converted to MP4: ep104_sq340_s0620_comp.v001.mp4
+
+Processing Shot: 104/340/0690
+Converted to MP4: ep104_sq340_s0690_animation.v003.mp4
+Converted to MP4: ep104_sq340_s0690_comp.v001.mp4
+
+Processing Shot: 104/350/0630
+Converted to MP4: ep104_sq350_s0630_animation.v002.mp4
+Converted to MP4: ep104_sq350_s0630_comp.v002.mp4
+
+Processing Shot: 104/350/0650
+Converted to MP4: ep104_sq350_s0650_animation.v002.mp4
+Converted to MP4: ep104_sq350_s0650_comp.v001.mp4
+
+Processing Shot: 104/351/0640
+Converted to MP4: ep104_sq351_s0640_animation.v004.mp4
+Converted to MP4: ep104_sq351_s0640_comp.v001.mp4
+
+Processing Shot: 104/370/0660
+Converted to MP4: ep104_sq370_s0660_animation.v001.mp4
+Converted to MP4: ep104_sq370_s0660_comp.v001.mp4
+
+Processing Shot: 104/370/0700
+Converted to MP4: ep104_sq370_s0700_animation.v002.mp4
+Converted to MP4: ep104_sq370_s0700_comp.v001.mp4
+
+Processing Shot: 104/371/0670
+Converted to MP4: ep104_sq371_s0670_animation.v001.mp4
+Converted to MP4: ep104_sq371_s0670_comp.v001.mp4
+
+Processing Shot: 107/011/0070
+Converted to MP4: ep107_sq011_s0070_animation.v001.mp4
+Converted to MP4: ep107_sq011_s0070_comp.v001.mp4
+
+Processing Shot: 107/012/0020
+Converted to MP4: ep107_sq012_s0020_animation.v002.mp4
+Converted to MP4: ep107_sq012_s0020_comp.v001.mp4
+
+Processing Shot: 107/012/0030
+Converted to MP4: ep107_sq012_s0030_animation.v003.mp4
+Converted to MP4: ep107_sq012_s0030_comp.v002.mp4
+
+Processing Shot: 107/012/0040
+Converted to MP4: ep107_sq012_s0040_animation.v001.mp4
+Converted to MP4: ep107_sq012_s0040_comp.v002.mp4
+
+Processing Shot: 107/012/0050
+Converted to MP4: ep107_sq012_s0050_animation.v003.mp4
+Converted to MP4: ep107_sq012_s0050_comp.v001.mp4
+
+Processing Shot: 107/012/0060
+Converted to MP4: ep107_sq012_s0060_animation.v002.mp4
+Converted to MP4: ep107_sq012_s0060_comp.v001.mp4
+
+Processing Shot: 107/012/0080
+Converted to MP4: ep107_sq012_s0080_animation.v002.mp4
+Converted to MP4: ep107_sq012_s0080_comp.v002.mp4
+
+Processing Shot: 107/012/0090
+Converted to MP4: ep107_sq012_s0090_animation.v002.mp4
+Converted to MP4: ep107_sq012_s0090_comp.v002.mp4
+
+Processing Shot: 107/013/0100
+Converted to MP4: ep107_sq013_s0100_animation.v002.mp4
+Converted to MP4: ep107_sq013_s0100_comp.v001.mp4
+
+Processing Shot: 107/013/0110
+Converted to MP4: ep107_sq013_s0110_animation.v001.mp4
+Converted to MP4: ep107_sq013_s0110_comp.v001.mp4
+
+Processing Shot: 107/013/0120
+Converted to MP4: ep107_sq013_s0120_animation.v002.mp4
+Converted to MP4: ep107_sq013_s0120_comp.v001.mp4
+
+Processing Shot: 107/014/0010
+Converted to MP4: ep107_sq014_s0010_animation.v004.mp4
+Converted to MP4: ep107_sq014_s0010_comp.v001.mp4
+
+Processing Shot: 107/021/0130
+Converted to MP4: ep107_sq021_s0130_animation.v002.mp4
+Converted to MP4: ep107_sq021_s0130_comp.v001.mp4
+
+Processing Shot: 107/021/0140
+Converted to MP4: ep107_sq021_s0140_animation.v002.mp4
+Converted to MP4: ep107_sq021_s0140_comp.v001.mp4
+
+Processing Shot: 107/021/0150
+Converted to MP4: ep107_sq021_s0150_animation.v002.mp4
+Converted to MP4: ep107_sq021_s0150_comp.v002.mp4
+
+Processing Shot: 107/021/0160
+Converted to MP4: ep107_sq021_s0160_animation.v001.mp4
+Converted to MP4: ep107_sq021_s0160_comp.v002.mp4
+
+Processing Shot: 107/021/0170
+Converted to MP4: ep107_sq021_s0170_animation.v003.mp4
+Converted to MP4: ep107_sq021_s0170_comp.v001.mp4
+
+Processing Shot: 107/022/0180
+Converted to MP4: ep107_sq022_s0180_animation.v002.mp4
+Converted to MP4: ep107_sq022_s0180_comp.v002.mp4
+
+Processing Shot: 107/031/0190
+Converted to MP4: ep107_sq031_s0190_animation.v002.mp4
+Converted to MP4: ep107_sq031_s0190_comp.v001.mp4
+
+Processing Shot: 107/031/0200
+Converted to MP4: ep107_sq031_s0200_animation.v001.mp4
+Converted to MP4: ep107_sq031_s0200_comp.v001.mp4
+
+Processing Shot: 107/032/0210
+Converted to MP4: ep107_sq032_s0210_animation.v001.mp4
+Converted to MP4: ep107_sq032_s0210_comp.v002.mp4
+
+Processing Shot: 107/033/0220
+Converted to MP4: ep107_sq033_s0220_animation.v001.mp4
+Converted to MP4: ep107_sq033_s0220_comp.v001.mp4
+
+Processing Shot: 107/033/0230
+Converted to MP4: ep107_sq033_s0230_animation.v002.mp4
+Converted to MP4: ep107_sq033_s0230_comp.v001.mp4
+
+Processing Shot: 107/033/0240
+Converted to MP4: ep107_sq033_s0240_animation.v003.mp4
+Converted to MP4: ep107_sq033_s0240_comp.v001.mp4
+
+Processing Shot: 107/042/0250
+Converted to MP4: ep107_sq042_s0250_animation.v001.mp4
+Converted to MP4: ep107_sq042_s0250_comp.v001.mp4
+
+Processing Shot: 107/051/0260
+Converted to MP4: ep107_sq051_s0260_animation.v001.mp4
+Converted to MP4: ep107_sq051_s0260_comp.v003.mp4
+
+Processing Shot: 107/060/0300
+Converted to MP4: ep107_sq060_s0300_animation.v003.mp4
+Converted to MP4: ep107_sq060_s0300_comp.v001.mp4
+
+Processing Shot: 107/061/0650
+Converted to MP4: ep107_sq061_s0650_animation.v001.mp4
+Converted to MP4: ep107_sq061_s0650_comp.v001.mp4
+
+Processing Shot: 107/062/0270
+Converted to MP4: ep107_sq062_s0270_animation.v002.mp4
+Converted to MP4: ep107_sq062_s0270_comp.v001.mp4
+
+Processing Shot: 107/062/0280
+Converted to MP4: ep107_sq062_s0280_animation.v002.mp4
+Converted to MP4: ep107_sq062_s0280_comp.v002.mp4
+
+Processing Shot: 107/063/0290
+No movie file found in BEFORE directory: X:\projects\BOG\episodes\107\sequences\063\shots\0290\anim\review\animation\v004
+Converted to MP4: ep107_sq063_s0290_comp.v002.mp4
+
+Processing Shot: 107/071/0310
+Converted to MP4: ep107_sq071_s0310_animation.v003.mp4
+Converted to MP4: ep107_sq071_s0310_comp.v001.mp4
+
+Processing Shot: 107/071/0320
+Converted to MP4: ep107_sq071_s0320_animation.v001.mp4
+Converted to MP4: ep107_sq071_s0320_comp.v001.mp4
+
+Processing Shot: 107/072/0460
+Converted to MP4: ep107_sq072_s0460_animation.v002.mp4
+Converted to MP4: ep107_sq072_s0460_comp.v001.mp4
+
+Processing Shot: 107/072/0470
+Converted to MP4: ep107_sq072_s0470_animation.v001.mp4
+Converted to MP4: ep107_sq072_s0470_comp.v001.mp4
+
+Processing Shot: 107/072/0480
+Converted to MP4: ep107_sq072_s0480_animation.v002.mp4
+Converted to MP4: ep107_sq072_s0480_comp.v001.mp4
+
+Processing Shot: 107/080/0520
+Converted to MP4: ep107_sq080_s0520_animation.v002.mp4
+Converted to MP4: ep107_sq080_s0520_comp.v001.mp4
+
+Processing Shot: 107/080/0530
+Converted to MP4: ep107_sq080_s0530_animation.v002.mp4
+Converted to MP4: ep107_sq080_s0530_comp.v001.mp4
+
+Processing Shot: 107/080/0550
+Converted to MP4: ep107_sq080_s0550_animation.v002.mp4
+Converted to MP4: ep107_sq080_s0550_comp.v001.mp4
+
+Processing Shot: 107/080/0560
+Converted to MP4: ep107_sq080_s0560_animation.v002.mp4
+Converted to MP4: ep107_sq080_s0560_comp.v001.mp4
+
+Processing Shot: 107/080/0570
+Converted to MP4: ep107_sq080_s0570_animation.v001.mp4
+Converted to MP4: ep107_sq080_s0570_comp.v001.mp4
+
+Processing Shot: 107/080/0580
+Converted to MP4: ep107_sq080_s0580_animation.v001.mp4
+Converted to MP4: ep107_sq080_s0580_comp.v001.mp4
+
+Processing Shot: 107/081/0500
+Converted to MP4: ep107_sq081_s0500_animation.v001.mp4
+Converted to MP4: ep107_sq081_s0500_comp.v001.mp4
+
+Processing Shot: 107/081/0510
+Converted to MP4: ep107_sq081_s0510_animation.v002.mp4
+Converted to MP4: ep107_sq081_s0510_comp.v001.mp4
+
+Processing Shot: 107/083/0540
+Converted to MP4: ep107_sq083_s0540_animation.v002.mp4
+Converted to MP4: ep107_sq083_s0540_comp.v001.mp4
+
+Processing Shot: 107/091/0660
+Converted to MP4: ep107_sq091_s0660_animation.v001.mp4
+Converted to MP4: ep107_sq091_s0660_comp.v003.mp4
+
+Processing Shot: 107/092/0670
+Converted to MP4: ep107_sq092_s0670_animation.v002.mp4
+Converted to MP4: ep107_sq092_s0670_comp.v004.mp4
+
+Processing Shot: 107/092/0680
+Missing review path: X:\projects\BOG\episodes\107\sequences\092\shots\0680\anim\review\animation
+BEFORE directory missing: None
+Missing review path: X:\projects\BOG\episodes\107\sequences\092\shots\0680\cmp\review\comp
+AFTER directory missing: None
+
+Processing Shot: 107/101/0590
+Converted to MP4: ep107_sq101_s0590_animation.v001.mp4
+Converted to MP4: ep107_sq101_s0590_comp.v001.mp4
+
+Processing Shot: 107/101/0600
+Converted to MP4: ep107_sq101_s0600_animation.v002.mp4
+Converted to MP4: ep107_sq101_s0600_comp.v001.mp4
+
+Processing Shot: 107/101/0610
+Converted to MP4: ep107_sq101_s0610_animation.v002.mp4
+Converted to MP4: ep107_sq101_s0610_comp.v001.mp4
+
+Processing Shot: 107/101/0620
+Converted to MP4: ep107_sq101_s0620_animation.v003.mp4
+Converted to MP4: ep107_sq101_s0620_comp.v001.mp4
+
+Processing Shot: 107/102/0630
+Converted to MP4: ep107_sq102_s0630_animation.v002.mp4
+Converted to MP4: ep107_sq102_s0630_comp.v001.mp4
+
+Processing Shot: 107/102/0640
+Converted to MP4: ep107_sq102_s0640_animation.v002.mp4
+Converted to MP4: ep107_sq102_s0640_comp.v002.mp4
+
+Processing Shot: 107/200/0330
+Converted to MP4: ep107_sq200_s0330_animation.v002.mp4
+Converted to MP4: ep107_sq200_s0330_comp.v001.mp4
+
+Processing Shot: 107/210/0340
+Converted to MP4: ep107_sq210_s0340_animation.v002.mp4
+Converted to MP4: ep107_sq210_s0340_comp.v001.mp4
+
+Processing Shot: 107/220/0350
+Converted to MP4: ep107_sq220_s0350_animation.v002.mp4
+Converted to MP4: ep107_sq220_s0350_comp.v001.mp4
+
+Processing Shot: 107/220/0360
+No movie file found in BEFORE directory: X:\projects\BOG\episodes\107\sequences\220\shots\0360\anim\review\animation\v004
+Converted to MP4: ep107_sq220_s0360_comp.v001.mp4
+
+Processing Shot: 107/230/0370
+Converted to MP4: ep107_sq230_s0370_animation.v001.mp4
+Converted to MP4: ep107_sq230_s0370_comp.v001.mp4
+
+Processing Shot: 107/240/0380
+Converted to MP4: ep107_sq240_s0380_animation.v001.mp4
+Converted to MP4: ep107_sq240_s0380_comp.v003.mp4
+
+Processing Shot: 107/240/0390
+Converted to MP4: ep107_sq240_s0390_animation.v002.mp4
+Converted to MP4: ep107_sq240_s0390_comp.v002.mp4
+
+Processing Shot: 107/240/0400
+Converted to MP4: ep107_sq240_s0400_animation.v002.mp4
+Converted to MP4: ep107_sq240_s0400_comp.v004.mp4
+
+Processing Shot: 107/250/0410
+Converted to MP4: ep107_sq250_s0410_animation.v002.mp4
+Converted to MP4: ep107_sq250_s0410_comp.v002.mp4
+
+Processing Shot: 107/260/0420
+Converted to MP4: ep107_sq260_s0420_animation.v001.mp4
+Converted to MP4: ep107_sq260_s0420_comp.v001.mp4
+
+Processing Shot: 107/271/0430
+Converted to MP4: ep107_sq271_s0430_animation.v002.mp4
+Converted to MP4: ep107_sq271_s0430_comp.v001.mp4
+
+Processing Shot: 107/271/0440
+Converted to MP4: ep107_sq271_s0440_animation.v001.mp4
+Converted to MP4: ep107_sq271_s0440_comp.v004.mp4
+
+Processing Shot: 107/271/0450
+Converted to MP4: ep107_sq271_s0450_animation.v002.mp4
+Converted to MP4: ep107_sq271_s0450_comp.v001.mp4
+
+Processing Shot: 107/281/0490
+Converted to MP4: ep107_sq281_s0490_animation.v002.mp4
+Converted to MP4: ep107_sq281_s0490_comp.v002.mp4
+
+Processing Shot: 108/010/0070
+Converted to MP4: ep108_sq010_s0070_animation.v001.mp4
+Converted to MP4: ep108_sq010_s0070_comp.v002.mp4
+
+Processing Shot: 108/011/0010
+Converted to MP4: ep108_sq011_s0010_animation.v001.mp4
+Converted to MP4: ep108_sq011_s0010_comp.v001.mp4
+
+Processing Shot: 108/011/0020
+No movie file found in BEFORE directory: X:\projects\BOG\episodes\108\sequences\011\shots\0020\anim\review\animation\v002
+Converted to MP4: ep108_sq011_s0020_comp.v001.mp4
+
+Processing Shot: 108/011/0030
+Converted to MP4: ep108_sq011_s0030_animation.v001.mp4
+Converted to MP4: ep108_sq011_s0030_comp.v001.mp4
+
+Processing Shot: 108/011/0040
+Converted to MP4: ep108_sq011_s0040_animation.v001.mp4
+Converted to MP4: ep108_sq011_s0040_comp.v003.mp4
+
+Processing Shot: 108/011/0050
+Converted to MP4: ep108_sq011_s0050_animation.v001.mp4
+Converted to MP4: ep108_sq011_s0050_comp.v001.mp4
+
+Processing Shot: 108/011/0060
+Converted to MP4: ep108_sq011_s0060_animation.v002.mp4
+Converted to MP4: ep108_sq011_s0060_comp.v002.mp4
+
+Processing Shot: 108/012/0080
+Converted to MP4: ep108_sq012_s0080_animation.v001.mp4
+Converted to MP4: ep108_sq012_s0080_comp.v002.mp4
+
+Processing Shot: 108/022/0090
+Converted to MP4: ep108_sq022_s0090_animation.v002.mp4
+Converted to MP4: ep108_sq022_s0090_comp.v001.mp4
+
+Processing Shot: 108/022/0100
+Converted to MP4: ep108_sq022_s0100_animation.v002.mp4
+Converted to MP4: ep108_sq022_s0100_comp.v001.mp4
+
+Processing Shot: 108/022/0110
+Converted to MP4: ep108_sq022_s0110_animation.v002.mp4
+Converted to MP4: ep108_sq022_s0110_comp.v002.mp4
+
+Processing Shot: 108/022/0120
+Converted to MP4: ep108_sq022_s0120_animation.v002.mp4
+Converted to MP4: ep108_sq022_s0120_comp.v001.mp4
+
+Processing Shot: 108/022/0130
+Converted to MP4: ep108_sq022_s0130_animation.v002.mp4
+Converted to MP4: ep108_sq022_s0130_comp.v003.mp4
+
+Processing Shot: 108/030/0140
+Converted to MP4: ep108_sq030_s0140_animation.v003.mp4
+Converted to MP4: ep108_sq030_s0140_comp.v001.mp4
+
+Processing Shot: 108/030/0160
+Converted to MP4: ep108_sq030_s0160_animation.v002.mp4
+Converted to MP4: ep108_sq030_s0160_comp.v001.mp4
+
+Processing Shot: 108/040/0190
+Converted to MP4: ep108_sq040_s0190_animation.v001.mp4
+Converted to MP4: ep108_sq040_s0190_comp.v001.mp4
+
+Processing Shot: 108/042/0200
+Converted to MP4: ep108_sq042_s0200_animation.v002.mp4
+Converted to MP4: ep108_sq042_s0200_comp.v001.mp4
+
+Processing Shot: 108/050/0150
+Converted to MP4: ep108_sq050_s0150_animation.v001.mp4
+Converted to MP4: ep108_sq050_s0150_comp.v001.mp4
+
+Processing Shot: 108/060/0170
+Converted to MP4: ep108_sq060_s0170_animation.v002.mp4
+Converted to MP4: ep108_sq060_s0170_comp.v002.mp4
+
+Processing Shot: 108/060/0180
+Converted to MP4: ep108_sq060_s0180_animation.v001.mp4
+Converted to MP4: ep108_sq060_s0180_comp.v002.mp4
+
+Processing Shot: 108/071/0210
+Converted to MP4: ep108_sq071_s0210_animation.v003.mp4
+Converted to MP4: ep108_sq071_s0210_comp.v001.mp4
+
+Processing Shot: 108/071/0220
+Converted to MP4: ep108_sq071_s0220_animation.v003.mp4
+Converted to MP4: ep108_sq071_s0220_comp.v001.mp4
+
+Processing Shot: 108/071/0230
+Converted to MP4: ep108_sq071_s0230_animation.v002.mp4
+Converted to MP4: ep108_sq071_s0230_comp.v001.mp4
+
+Processing Shot: 108/080/0300
+Converted to MP4: ep108_sq080_s0300_animation.v001.mp4
+Converted to MP4: ep108_sq080_s0300_comp.v001.mp4
+
+Processing Shot: 108/080/0320
+Converted to MP4: ep108_sq080_s0320_animation.v002.mp4
+Converted to MP4: ep108_sq080_s0320_comp.v001.mp4
+
+Processing Shot: 108/081/0310
+Converted to MP4: ep108_sq081_s0310_animation.v001.mp4
+Converted to MP4: ep108_sq081_s0310_comp.v001.mp4
+
+Processing Shot: 108/081/0340
+Converted to MP4: ep108_sq081_s0340_animation.v001.mp4
+Converted to MP4: ep108_sq081_s0340_comp.v001.mp4
+
+Processing Shot: 108/083/0250
+Converted to MP4: ep108_sq083_s0250_animation.v003.mp4
+Converted to MP4: ep108_sq083_s0250_comp.v001.mp4
+
+Processing Shot: 108/085/0290
+Converted to MP4: ep108_sq085_s0290_animation.v002.mp4
+Converted to MP4: ep108_sq085_s0290_comp.v001.mp4
+
+Processing Shot: 108/090/0350
+Converted to MP4: ep108_sq090_s0350_animation.v002.mp4
+Converted to MP4: ep108_sq090_s0350_comp.v003.mp4
+
+Processing Shot: 108/110/0460
+Converted to MP4: ep108_sq110_s0460_animation.v002.mp4
+Converted to MP4: ep108_sq110_s0460_comp.v002.mp4
+
+Processing Shot: 108/110/0470
+Converted to MP4: ep108_sq110_s0470_animation.v003.mp4
+Converted to MP4: ep108_sq110_s0470_comp.v001.mp4
+
+Processing Shot: 108/110/0480
+Converted to MP4: ep108_sq110_s0480_animation.v002.mp4
+Converted to MP4: ep108_sq110_s0480_comp.v001.mp4
+
+Processing Shot: 108/111/0500
+Converted to MP4: ep108_sq111_s0500_animation.v002.mp4
+Converted to MP4: ep108_sq111_s0500_comp.v002.mp4
+
+Processing Shot: 108/120/0590
+Converted to MP4: ep108_sq120_s0590_animation.v001.mp4
+Converted to MP4: ep108_sq120_s0590_comp.v002.mp4
+
+Processing Shot: 108/120/0620
+Converted to MP4: ep108_sq120_s0620_animation.v002.mp4
+Converted to MP4: ep108_sq120_s0620_comp.v001.mp4
+
+Processing Shot: 108/121/0510
+Converted to MP4: ep108_sq121_s0510_animation.v002.mp4
+Converted to MP4: ep108_sq121_s0510_comp.v002.mp4
+
+Processing Shot: 108/121/0520
+Converted to MP4: ep108_sq121_s0520_animation.v001.mp4
+Converted to MP4: ep108_sq121_s0520_comp.v002.mp4
+
+Processing Shot: 108/121/0530
+Converted to MP4: ep108_sq121_s0530_animation.v002.mp4
+Converted to MP4: ep108_sq121_s0530_comp.v001.mp4
+
+Processing Shot: 108/121/0540
+No movie file found in BEFORE directory: X:\projects\BOG\episodes\108\sequences\121\shots\0540\anim\review\animation\v002
+Converted to MP4: ep108_sq121_s0540_comp.v002.mp4
+
+Processing Shot: 108/121/0550
+Converted to MP4: ep108_sq121_s0550_animation.v003.mp4
+Converted to MP4: ep108_sq121_s0550_comp.v001.mp4
+
+Processing Shot: 108/121/0570
+Converted to MP4: ep108_sq121_s0570_animation.v001.mp4
+Converted to MP4: ep108_sq121_s0570_comp.v001.mp4
+
+Processing Shot: 108/121/0580
+Converted to MP4: ep108_sq121_s0580_animation.v001.mp4
+Converted to MP4: ep108_sq121_s0580_comp.v002.mp4
+
+Processing Shot: 108/122/0560
+Converted to MP4: ep108_sq122_s0560_animation.v002.mp4
+Converted to MP4: ep108_sq122_s0560_comp.v001.mp4
+
+Processing Shot: 108/123/0650
+Converted to MP4: ep108_sq123_s0650_animation.v002.mp4
+Converted to MP4: ep108_sq123_s0650_comp.v002.mp4
+
+Processing Shot: 108/142/0730
+Converted to MP4: ep108_sq142_s0730_animation.v002.mp4
+Converted to MP4: ep108_sq142_s0730_comp.v001.mp4
+
+Processing Shot: 108/142/0740
+Converted to MP4: ep108_sq142_s0740_animation.v002.mp4
+Converted to MP4: ep108_sq142_s0740_comp.v001.mp4
+
+Processing Shot: 108/142/0750
+Converted to MP4: ep108_sq142_s0750_animation.v001.mp4
+Converted to MP4: ep108_sq142_s0750_comp.v001.mp4
+
+Processing Shot: 108/142/0760
+Converted to MP4: ep108_sq142_s0760_animation.v002.mp4
+Converted to MP4: ep108_sq142_s0760_comp.v001.mp4
+
+Processing Shot: 108/150/0770
+Converted to MP4: ep108_sq150_s0770_animation.v001.mp4
+Converted to MP4: ep108_sq150_s0770_comp.v001.mp4
+
+Processing Shot: 108/150/0780
+Converted to MP4: ep108_sq150_s0780_animation.v002.mp4
+Converted to MP4: ep108_sq150_s0780_comp.v001.mp4
+
+Processing Shot: 108/150/0820
+Converted to MP4: ep108_sq150_s0820_animation.v002.mp4
+Converted to MP4: ep108_sq150_s0820_comp.v002.mp4
+
+Processing Shot: 108/150/0830
+Converted to MP4: ep108_sq150_s0830_animation.v002.mp4
+Converted to MP4: ep108_sq150_s0830_comp.v001.mp4
+
+Processing Shot: 108/151/0790
+Converted to MP4: ep108_sq151_s0790_animation.v001.mp4
+Converted to MP4: ep108_sq151_s0790_comp.v001.mp4
+
+Processing Shot: 108/151/0800
+Converted to MP4: ep108_sq151_s0800_animation.v002.mp4
+Converted to MP4: ep108_sq151_s0800_comp.v001.mp4
+
+Processing Shot: 108/151/0810
+Converted to MP4: ep108_sq151_s0810_animation.v002.mp4
+Converted to MP4: ep108_sq151_s0810_comp.v001.mp4
+
+Processing Shot: 108/152/0840
+Converted to MP4: ep108_sq152_s0840_animation.v003.mp4
+Converted to MP4: ep108_sq152_s0840_comp.v001.mp4
+
+Processing Shot: 108/152/0850
+Converted to MP4: ep108_sq152_s0850_animation.v002.mp4
+Converted to MP4: ep108_sq152_s0850_comp.v001.mp4
+
+Processing Shot: 108/170/0400
+Converted to MP4: ep108_sq170_s0400_animation.v002.mp4
+Converted to MP4: ep108_sq170_s0400_comp.v001.mp4
+
+Processing Shot: 108/170/0410
+Converted to MP4: ep108_sq170_s0410_animation.v002.mp4
+Converted to MP4: ep108_sq170_s0410_comp.v001.mp4
+
+Processing Shot: 108/170/0450
+Converted to MP4: ep108_sq170_s0450_animation.v002.mp4
+Converted to MP4: ep108_sq170_s0450_comp.v001.mp4
+
+Processing Shot: 108/170/0490
+Converted to MP4: ep108_sq170_s0490_animation.v002.mp4
+Converted to MP4: ep108_sq170_s0490_comp.v001.mp4
+
+Processing Shot: 108/200/0380
+Converted to MP4: ep108_sq200_s0380_animation.v002.mp4
+Converted to MP4: ep108_sq200_s0380_comp.v002.mp4
+
+Processing Shot: 108/200/0390
+Converted to MP4: ep108_sq200_s0390_animation.v002.mp4
+Converted to MP4: ep108_sq200_s0390_comp.v001.mp4
+
+Processing Shot: 108/201/0360
+Converted to MP4: ep108_sq201_s0360_animation.v002.mp4
+Converted to MP4: ep108_sq201_s0360_comp.v001.mp4
+
+Processing Shot: 108/201/0370
+Converted to MP4: ep108_sq201_s0370_animation.v001.mp4
+Converted to MP4: ep108_sq201_s0370_comp.v001.mp4
+
+Processing Shot: 108/220/0670
+Converted to MP4: ep108_sq220_s0670_animation.v002.mp4
+Converted to MP4: ep108_sq220_s0670_comp.v001.mp4
+
+Processing Shot: 108/221/0600
+No movie file found in BEFORE directory: X:\projects\BOG\episodes\108\sequences\221\shots\0600\anim\review\animation\v002
+Converted to MP4: ep108_sq221_s0600_comp.v001.mp4
+
+Processing Shot: 108/221/0630
+Converted to MP4: ep108_sq221_s0630_animation.v003.mp4
+Converted to MP4: ep108_sq221_s0630_comp.v001.mp4
+
+Processing Shot: 108/222/0680
+Converted to MP4: ep108_sq222_s0680_animation.v001.mp4
+Converted to MP4: ep108_sq222_s0680_comp.v001.mp4
+
+Processing Shot: 108/222/0690
+Converted to MP4: ep108_sq222_s0690_animation.v002.mp4
+Converted to MP4: ep108_sq222_s0690_comp.v001.mp4
+
+Processing Shot: 108/223/0610
+Converted to MP4: ep108_sq223_s0610_animation.v001.mp4
+Converted to MP4: ep108_sq223_s0610_comp.v001.mp4
+
+Processing Shot: 108/224/0640
+Converted to MP4: ep108_sq224_s0640_animation.v002.mp4
+Converted to MP4: ep108_sq224_s0640_comp.v001.mp4
+
+Processing Shot: 108/224/0660
+Converted to MP4: ep108_sq224_s0660_animation.v001.mp4
+Converted to MP4: ep108_sq224_s0660_comp.v001.mp4
+
+Processing Shot: 108/225/0700
+Converted to MP4: ep108_sq225_s0700_animation.v002.mp4
+Converted to MP4: ep108_sq225_s0700_comp.v002.mp4
+
+Processing Shot: 108/225/0710
+Converted to MP4: ep108_sq225_s0710_animation.v002.mp4
+Converted to MP4: ep108_sq225_s0710_comp.v001.mp4
+
+Processing Shot: 108/241/0720
+Converted to MP4: ep108_sq241_s0720_animation.v002.mp4
+Converted to MP4: ep108_sq241_s0720_comp.v001.mp4
+
+Processing Shot: 108/271/0420
+Converted to MP4: ep108_sq271_s0420_animation.v003.mp4
+Converted to MP4: ep108_sq271_s0420_comp.v003.mp4
+
+Processing Shot: 108/271/0430
+Converted to MP4: ep108_sq271_s0430_animation.v002.mp4
+Converted to MP4: ep108_sq271_s0430_comp.v002.mp4
+
+Processing Shot: 108/271/0440
+Converted to MP4: ep108_sq271_s0440_animation.v002.mp4
+Converted to MP4: ep108_sq271_s0440_comp.v001.mp4
+
+Processing Shot: 108/283/0240
+Converted to MP4: ep108_sq283_s0240_animation.v002.mp4
+Converted to MP4: ep108_sq283_s0240_comp.v001.mp4
+
+Processing Shot: 108/284/0260
+Converted to MP4: ep108_sq284_s0260_animation.v002.mp4
+Converted to MP4: ep108_sq284_s0260_comp.v001.mp4
+
+Processing Shot: 108/284/0270
+Converted to MP4: ep108_sq284_s0270_animation.v001.mp4
+Converted to MP4: ep108_sq284_s0270_comp.v003.mp4
+
+Processing Shot: 108/285/0280
+Converted to MP4: ep108_sq285_s0280_animation.v002.mp4
+Converted to MP4: ep108_sq285_s0280_comp.v001.mp4
+
+Processing Shot: 108/285/0330
+Converted to MP4: ep108_sq285_s0330_animation.v001.mp4
+Converted to MP4: ep108_sq285_s0330_comp.v001.mp4
+
+Processing Shot: 109/010/0010
+Converted to MP4: ep109_sq010_s0010_animation.v003.mp4
+Converted to MP4: ep109_sq010_s0010_comp.v001.mp4
+
+Processing Shot: 109/010/0020
+Converted to MP4: ep109_sq010_s0020_animation.v002.mp4
+Converted to MP4: ep109_sq010_s0020_comp.v001.mp4
+
+Processing Shot: 109/010/0030
+Converted to MP4: ep109_sq010_s0030_animation.v001.mp4
+Converted to MP4: ep109_sq010_s0030_comp.v001.mp4
+
+Processing Shot: 109/010/0050
+Converted to MP4: ep109_sq010_s0050_animation.v002.mp4
+Converted to MP4: ep109_sq010_s0050_comp.v001.mp4
+
+Processing Shot: 109/010/0080
+Converted to MP4: ep109_sq010_s0080_animation.v002.mp4
+Converted to MP4: ep109_sq010_s0080_comp.v001.mp4
+
+Processing Shot: 109/011/0040
+Converted to MP4: ep109_sq011_s0040_animation.v003.mp4
+Converted to MP4: ep109_sq011_s0040_comp.v001.mp4
+
+Processing Shot: 109/011/0060
+Converted to MP4: ep109_sq011_s0060_animation.v002.mp4
+Converted to MP4: ep109_sq011_s0060_comp.v001.mp4
+
+Processing Shot: 109/011/0770
+Converted to MP4: ep109_sq011_s0770_animation.v001.mp4
+Converted to MP4: ep109_sq011_s0770_comp.v002.mp4
+
+Processing Shot: 109/011/0780
+Converted to MP4: ep109_sq011_s0780_animation.v001.mp4
+Converted to MP4: ep109_sq011_s0780_comp.v001.mp4
+
+Processing Shot: 109/022/0130
+Converted to MP4: ep109_sq022_s0130_animation.v003.mp4
+Converted to MP4: ep109_sq022_s0130_comp.v001.mp4
+
+Processing Shot: 109/023/0140
+Converted to MP4: ep109_sq023_s0140_animation.v003.mp4
+Converted to MP4: ep109_sq023_s0140_comp.v001.mp4
+
+Processing Shot: 109/023/0150
+Converted to MP4: ep109_sq023_s0150_animation.v003.mp4
+Converted to MP4: ep109_sq023_s0150_comp.v001.mp4
+
+Processing Shot: 109/024/0100
+Converted to MP4: ep109_sq024_s0100_animation.v003.mp4
+Converted to MP4: ep109_sq024_s0100_comp.v002.mp4
+
+Processing Shot: 109/025/0120
+Converted to MP4: ep109_sq025_s0120_animation.v003.mp4
+Converted to MP4: ep109_sq025_s0120_comp.v001.mp4
+
+Processing Shot: 109/030/0820
+Converted to MP4: ep109_sq030_s0820_animation.v001.mp4
+Converted to MP4: ep109_sq030_s0820_comp.v001.mp4
+
+Processing Shot: 109/031/0110
+Converted to MP4: ep109_sq031_s0110_animation.v002.mp4
+Converted to MP4: ep109_sq031_s0110_comp.v001.mp4
+
+Processing Shot: 109/031/0230
+Converted to MP4: ep109_sq031_s0230_animation.v003.mp4
+Converted to MP4: ep109_sq031_s0230_comp.v001.mp4
+
+Processing Shot: 109/031/0240
+Converted to MP4: ep109_sq031_s0240_animation.v003.mp4
+Converted to MP4: ep109_sq031_s0240_comp.v001.mp4
+
+Processing Shot: 109/031/0790
+Converted to MP4: ep109_sq031_s0790_animation.v003.mp4
+Converted to MP4: ep109_sq031_s0790_comp.v001.mp4
+
+Processing Shot: 109/040/0840
+Converted to MP4: ep109_sq040_s0840_animation.v003.mp4
+Converted to MP4: ep109_sq040_s0840_comp.v001.mp4
+
+Processing Shot: 109/043/0810
+Converted to MP4: ep109_sq043_s0810_animation.v003.mp4
+Converted to MP4: ep109_sq043_s0810_comp.v001.mp4
+
+Processing Shot: 109/044/0250
+Converted to MP4: ep109_sq044_s0250_animation.v001.mp4
+Converted to MP4: ep109_sq044_s0250_comp.v001.mp4
+
+Processing Shot: 109/044/0260
+Converted to MP4: ep109_sq044_s0260_animation.v003.mp4
+Converted to MP4: ep109_sq044_s0260_comp.v001.mp4
+
+Processing Shot: 109/045/0160
+Converted to MP4: ep109_sq045_s0160_animation.v001.mp4
+Converted to MP4: ep109_sq045_s0160_comp.v002.mp4
+
+Processing Shot: 109/045/0170
+Converted to MP4: ep109_sq045_s0170_animation.v003.mp4
+Converted to MP4: ep109_sq045_s0170_comp.v003.mp4
+
+Processing Shot: 109/045/0180
+Converted to MP4: ep109_sq045_s0180_animation.v002.mp4
+Converted to MP4: ep109_sq045_s0180_comp.v001.mp4
+
+Processing Shot: 109/050/0190
+Converted to MP4: ep109_sq050_s0190_animation.v003.mp4
+Converted to MP4: ep109_sq050_s0190_comp.v001.mp4
+
+Processing Shot: 109/050/0210
+Converted to MP4: ep109_sq050_s0210_animation.v003.mp4
+Converted to MP4: ep109_sq050_s0210_comp.v001.mp4
+
+Processing Shot: 109/050/0220
+Converted to MP4: ep109_sq050_s0220_animation.v002.mp4
+Converted to MP4: ep109_sq050_s0220_comp.v001.mp4
+
+Processing Shot: 109/050/0800
+Converted to MP4: ep109_sq050_s0800_animation.v002.mp4
+Converted to MP4: ep109_sq050_s0800_comp.v001.mp4
+
+Processing Shot: 109/050/0830
+Converted to MP4: ep109_sq050_s0830_animation.v003.mp4
+Converted to MP4: ep109_sq050_s0830_comp.v001.mp4
+
+Processing Shot: 109/051/0200
+Converted to MP4: ep109_sq051_s0200_animation.v002.mp4
+Converted to MP4: ep109_sq051_s0200_comp.v001.mp4
+
+Processing Shot: 109/061/0270
+Converted to MP4: ep109_sq061_s0270_animation.v001.mp4
+Converted to MP4: ep109_sq061_s0270_comp.v002.mp4
+
+Processing Shot: 109/061/0280
+Converted to MP4: ep109_sq061_s0280_animation.v004.mp4
+Converted to MP4: ep109_sq061_s0280_comp.v002.mp4
+
+Processing Shot: 109/070/0320
+Converted to MP4: ep109_sq070_s0320_animation.v002.mp4
+Converted to MP4: ep109_sq070_s0320_comp.v001.mp4
+
+Processing Shot: 109/080/0330
+Converted to MP4: ep109_sq080_s0330_animation.v003.mp4
+Converted to MP4: ep109_sq080_s0330_comp.v002.mp4
+
+Processing Shot: 109/080/0340
+Converted to MP4: ep109_sq080_s0340_animation.v003.mp4
+Converted to MP4: ep109_sq080_s0340_comp.v003.mp4
+
+Processing Shot: 109/090/0350
+Converted to MP4: ep109_sq090_s0350_animation.v003.mp4
+Converted to MP4: ep109_sq090_s0350_comp.v002.mp4
+
+Processing Shot: 109/090/0360
+Converted to MP4: ep109_sq090_s0360_animation.v001.mp4
+Converted to MP4: ep109_sq090_s0360_comp.v001.mp4
+
+Processing Shot: 109/100/0380
+Converted to MP4: ep109_sq100_s0380_animation.v003.mp4
+Converted to MP4: ep109_sq100_s0380_comp.v001.mp4
+
+Processing Shot: 109/100/0400
+Converted to MP4: ep109_sq100_s0400_animation.v003.mp4
+Converted to MP4: ep109_sq100_s0400_comp.v001.mp4
+
+Processing Shot: 109/100/0410
+Converted to MP4: ep109_sq100_s0410_animation.v003.mp4
+Converted to MP4: ep109_sq100_s0410_comp.v001.mp4
+
+Processing Shot: 109/100/0420
+Converted to MP4: ep109_sq100_s0420_animation.v002.mp4
+Converted to MP4: ep109_sq100_s0420_comp.v001.mp4
+
+Processing Shot: 109/110/0460
+Converted to MP4: ep109_sq110_s0460_animation.v001.mp4
+Converted to MP4: ep109_sq110_s0460_comp.v001.mp4
+
+Processing Shot: 109/110/0470
+Converted to MP4: ep109_sq110_s0470_animation.v001.mp4
+Converted to MP4: ep109_sq110_s0470_comp.v001.mp4
+
+Processing Shot: 109/110/0480
+Converted to MP4: ep109_sq110_s0480_animation.v004.mp4
+Converted to MP4: ep109_sq110_s0480_comp.v001.mp4
+
+Processing Shot: 109/111/0430
+Converted to MP4: ep109_sq111_s0430_animation.v003.mp4
+Converted to MP4: ep109_sq111_s0430_comp.v001.mp4
+
+Processing Shot: 109/111/0440
+Converted to MP4: ep109_sq111_s0440_animation.v002.mp4
+Converted to MP4: ep109_sq111_s0440_comp.v001.mp4
+
+Processing Shot: 109/111/0450
+Converted to MP4: ep109_sq111_s0450_animation.v001.mp4
+Converted to MP4: ep109_sq111_s0450_comp.v001.mp4
+
+Processing Shot: 109/111/0490
+Converted to MP4: ep109_sq111_s0490_animation.v002.mp4
+Converted to MP4: ep109_sq111_s0490_comp.v002.mp4
+
+Processing Shot: 109/120/0500
+Converted to MP4: ep109_sq120_s0500_animation.v001.mp4
+Converted to MP4: ep109_sq120_s0500_comp.v001.mp4
+
+Processing Shot: 109/120/0540
+Converted to MP4: ep109_sq120_s0540_animation.v001.mp4
+Converted to MP4: ep109_sq120_s0540_comp.v003.mp4
+
+Processing Shot: 109/120/0550
+Converted to MP4: ep109_sq120_s0550_animation.v003.mp4
+Converted to MP4: ep109_sq120_s0550_comp.v001.mp4
+
+Processing Shot: 109/120/0560
+Converted to MP4: ep109_sq120_s0560_animation.v001.mp4
+Converted to MP4: ep109_sq120_s0560_comp.v001.mp4
+
+Processing Shot: 109/120/0580
+Converted to MP4: ep109_sq120_s0580_animation.v002.mp4
+Converted to MP4: ep109_sq120_s0580_comp.v001.mp4
+
+Processing Shot: 109/120/0890
+Converted to MP4: ep109_sq120_s0890_animation.v001.mp4
+Converted to MP4: ep109_sq120_s0890_comp.v001.mp4
+
+Processing Shot: 109/121/0520
+Converted to MP4: ep109_sq121_s0520_animation.v003.mp4
+Converted to MP4: ep109_sq121_s0520_comp.v001.mp4
+
+Processing Shot: 109/121/0530
+Converted to MP4: ep109_sq121_s0530_animation.v003.mp4
+Converted to MP4: ep109_sq121_s0530_comp.v002.mp4
+
+Processing Shot: 109/122/0510
+Converted to MP4: ep109_sq122_s0510_animation.v002.mp4
+Converted to MP4: ep109_sq122_s0510_comp.v001.mp4
+
+Processing Shot: 109/124/0570
+Converted to MP4: ep109_sq124_s0570_animation.v002.mp4
+Converted to MP4: ep109_sq124_s0570_comp.v001.mp4
+
+Processing Shot: 109/130/0630
+Converted to MP4: ep109_sq130_s0630_animation.v003.mp4
+Converted to MP4: ep109_sq130_s0630_comp.v001.mp4
+
+Processing Shot: 109/130/0650
+Converted to MP4: ep109_sq130_s0650_animation.v003.mp4
+Converted to MP4: ep109_sq130_s0650_comp.v001.mp4
+
+Processing Shot: 109/130/0660
+Missing review path: X:\projects\BOG\episodes\109\sequences\130\shots\0660\anim\review\animation
+BEFORE directory missing: None
+Missing review path: X:\projects\BOG\episodes\109\sequences\130\shots\0660\cmp\review\comp
+AFTER directory missing: None
+
+Processing Shot: 109/131/0590
+Converted to MP4: ep109_sq131_s0590_animation.v002.mp4
+Converted to MP4: ep109_sq131_s0590_comp.v002.mp4
+
+Processing Shot: 109/131/0600
+Converted to MP4: ep109_sq131_s0600_animation.v001.mp4
+Converted to MP4: ep109_sq131_s0600_comp.v001.mp4
+
+Processing Shot: 109/131/0610
+Converted to MP4: ep109_sq131_s0610_animation.v003.mp4
+Converted to MP4: ep109_sq131_s0610_comp.v001.mp4
+
+Processing Shot: 109/131/0620
+Converted to MP4: ep109_sq131_s0620_animation.v002.mp4
+Converted to MP4: ep109_sq131_s0620_comp.v002.mp4
+
+Processing Shot: 109/131/0640
+Converted to MP4: ep109_sq131_s0640_animation.v003.mp4
+Converted to MP4: ep109_sq131_s0640_comp.v001.mp4
+
+Processing Shot: 109/141/0680
+Converted to MP4: ep109_sq141_s0680_animation.v002.mp4
+Error reading video duration for D:\lightlab\training_data\BOG\episodes\109\sequences\141\shots\0680\before\ep109_sq141_s0680_animation.v002.mp4: MoviePy error: failed to read the first frame of video file D:\lightlab\training_data\BOG\episodes\109\sequences\141\shots\0680\before\ep109_sq141_s0680_animation.v002.mp4. That might mean that the file is corrupted. That may also mean that you are using a deprecated version of FFMPEG. On Ubuntu/Debian for instance the version in the repos is deprecated. Please update to a recent version from the website.

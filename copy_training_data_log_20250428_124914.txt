@@ -1,0 +1,20 @@
+
+Processing Shot: 100/350/0020
+No version directories in: X:\projects\BOG\episodes\100\sequences\350\shots\0020\anim\review\animation
+BEFORE directory missing: None
+No version directories in: X:\projects\BOG\episodes\100\sequences\350\shots\0020\cmp\review\comp
+AFTER directory missing: None
+
+Processing Shot: 100/380/0010
+Missing review path: X:\projects\BOG\episodes\100\sequences\380\shots\0010\anim\review\animation
+BEFORE directory missing: None
+Missing review path: X:\projects\BOG\episodes\100\sequences\380\shots\0010\cmp\review\comp
+AFTER directory missing: None
+
+Processing Shot: 101/010/0010
+BEFORE already processed, skipping: D:\lightlab\training_data\BOG\episodes\101\sequences\010\shots\0010\before\ep101_sq010_s0010_animation.v002.mp4
+AFTER already processed, skipping: D:\lightlab\training_data\BOG\episodes\101\sequences\010\shots\0010\after\ep101_sq010_s0010_comp.v003.mp4
+
+Processing Shot: 101/020/0020
+BEFORE already processed, skipping: D:\lightlab\training_data\BOG\episodes\101\sequences\020\shots\0020\before\ep101_sq020_s0020_animation.v002.mp4
+AFTER already processed, skipping: D:\lightlab\training_data\BOG\episodes\101\sequences\020\shots\0020\after\ep101_sq020_s0020_comp.v002.mp4
