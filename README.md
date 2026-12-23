@@ -1,6 +1,22 @@
 # Training Data Transfer Utilities
 
-Python utilities for copying, converting, and tallying video training data.
+**Prepare organized video datasets without manually copying and counting every clip.**
+
+For computer vision and media pipeline engineers. Python utilities for copying, converting, and tallying video training data.
+
+## How it works
+
+```mermaid
+flowchart TD
+    A[Project episode folders] --> B[Locate source clip versions]
+    B --> C{Conversion required?}
+    C -->|No| D[Copy clip]
+    C -->|Yes| E[FFmpeg conversion]
+    D --> F[Destination dataset]
+    E --> F
+    F --> G[Count clips and total duration]
+    B --> H[Local transfer log]
+```
 
 ## 🧩 Tools
 
