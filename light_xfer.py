@@ -7,9 +7,11 @@ from moviepy import VideoFileClip
 import traceback
 
 # Paths
-PROJECT_ROOT = Path(r"X:\projects\BAR")
-DEST_ROOT = Path(r"D:\lightlab\training_data\BAR")
-LOG_PATH = Path(__file__).parent / f"copy_training_data_log_{datetime.now().strftime('%Y%m%d_%H%M%S')}.txt"
+PROJECT_ROOT = Path(os.environ["LIGHTLAB_PROJECT_ROOT"]).expanduser()
+DEST_ROOT = Path(os.environ["LIGHTLAB_DEST_ROOT"]).expanduser()
+LOG_DIR = Path(os.environ.get("LIGHTLAB_LOG_DIR", Path.home() / ".local" / "state" / "lightlab-datapipeline"))
+LOG_DIR.mkdir(parents=True, exist_ok=True)
+LOG_PATH = LOG_DIR / f"copy_training_data_log_{datetime.now().strftime('%Y%m%d_%H%M%S')}.txt"
 
 # Logging utility
 log = open(LOG_PATH, 'w', encoding='utf-8')

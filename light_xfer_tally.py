@@ -4,7 +4,7 @@ from moviepy import VideoFileClip
 import traceback
 
 # Base directory
-DATASET_ROOT = Path(r"D:\lightlab\training_data\BOG\episodes")
+DATASET_ROOT = Path(os.environ["LIGHTLAB_DATASET_ROOT"]).expanduser()
 
 def get_video_duration(file_path: Path) -> float:
     """Get the duration of a video file in seconds."""

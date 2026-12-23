@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+copy_training_data_log_*.txt
+*.log
+training_data/
+datasets/
+*.mp4
+*.mov
